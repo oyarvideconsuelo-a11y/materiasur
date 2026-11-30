@@ -13,7 +13,7 @@ Contacto: soporte.materiasur@gmail.com
 |---|---|
 | `index.html` | Inicio: portada con imágenes en movimiento, tira de industrias y manifiesto |
 | `galeria.html` | Galería de productos; cada foto abre su ficha |
-| `ficha-<nombre>.html` | Una ficha por producto (9 en total) |
+| `ficha-<nombre>.html` | Una ficha por producto (9 en total en este momento) |
 | `lineadetiempo.html` | Políticas públicas y eventos históricos por década (1950–2020) y por país |
 | `mapainteractivo.html` | Mapa de Google My Maps incrustado a todo el ancho |
 | `cabecera.html` | Plantilla de la barra superior, para copiar igual en cada página (no se publica como página) |
