@@ -2,7 +2,7 @@
 
 Las industrias de cada país de Latinoamérica, puestas en mapa histórico, social, cultural y político.
 
-Sitio web de un proyecto de investigación de la cátedra de Historia del Diseño Industrial (FADU-UBA). Hecho solo con HTML y CSS, sin JavaScript, y publicado con GitHub Pages.
+Sitio web de un proyecto de investigación de la cátedra de Historia del Diseño Industrial (FADU-UBA).
 
 Sitio: https://oyarvideconsuelo-a11y.github.io/materiasur/
 Contacto: soporte.materiasur@gmail.com
