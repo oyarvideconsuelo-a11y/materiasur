@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Materia Sur</title>
+  <meta name="description" content="Las industrias de cada país de Latinoamérica, puestas en mapa histórico, social, cultural y político.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800&family=Montserrat:wght@500&display=swap">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body id="inicio">
+<a class="skip-link" href="#contenido">Ir al contenido</a>
+
+<!-- ======================================================================
+     BARRA SUPERIOR FIJA (igual que en lineadetiempo.html)
+     ====================================================================== -->
+<header class="ms-barra">
+  <div class="ms-barra-inner">
+    <input type="checkbox" id="menu-check" class="screen-reader-text" aria-label="Abrir menú">
+
+    <a class="ms-inicio" href="index.html" aria-label="Inicio" aria-current="page">
+      <svg class="ms-icono" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg>
+    </a>
+    <p class="ms-nombre">Materia Sur</p>
+
+    <label class="ms-menu-toggle" for="menu-check">Menú</label>
+
+    <nav class="ms-nav" aria-label="Secciones">
+      <ul>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="lineadetiempo.html">Línea de tiempo</a></li>
+        <li><a href="mapainteractivo.html">Mapa interactivo</a></li>
+      </ul>
+    </nav>
+
+    <details class="ms-buscar">
+      <summary aria-label="Buscar">
+        <svg class="ms-icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </summary>
+      <form role="search" action="galeria.html" method="get">
+        <label class="screen-reader-text" for="s">Buscar</label>
+        <input id="s" type="search" name="s">
+      </form>
+    </details>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ====================================================================
+       PORTADA: título + galería móvil de imágenes (solo CSS)
+       La tira se desplaza sola, se detiene al pasar el mouse y, si la
+       persona pidió menos movimiento, queda quieta y se recorre a mano.
+       El segundo grupo de imágenes repite el primero para que el bucle
+       no tenga corte; está oculto para lectores de pantalla.
+       ==================================================================== -->
+  <section class="hero" aria-labelledby="hero-titulo">
+    <div class="hero-texto">
+      <div class="hero-marca">
+        <h1 id="hero-titulo" class="hero-titulo"><span class="hero-materia">Materia</span> <span class="hero-sur">Sur</span></h1>
+      </div>
+      <p class="hero-bajada">Las industrias de cada país de Latinoamérica, puestas en mapa histórico, social, cultural y político.</p>
+    </div>
+
+    <div class="hero-tira" role="group" aria-label="Galería de imágenes en movimiento" tabindex="0">
+      <div class="hero-pista">
+        <ul class="hero-grupo">
+          <li><img src="img/hero/hero-01.jpg" width="528" height="519" alt="Textil andino con figuras geométricas en rojo, ocre y violeta"></li>
+          <li><img src="img/hero/hero-02.jpg" width="863" height="900" alt="Alfombra de diseño geométrico en rojo, negro y blanco, con círculos, rombos y triángulos"></li>
+          <li><img src="img/hero/hero-03.jpg" width="719" height="723" alt="Pila de cajones plásticos de colores"></li>
+          <li><img src="img/hero/hero-04.jpg" width="1084" height="900" alt="Azulejos de cerámica de colores, lisos y con motivos florales"></li>
+          <li><img src="img/hero/hero-05.jpg" width="601" height="800" alt="Sillas plásticas apiladas, rojas, amarillas y grises"></li>
+          <li><img src="img/hero/hero-06.jpg" width="720" height="720" alt="Máscaras de animales pintadas a mano, colgadas sobre una pared oscura"></li>
+          <li><img src="img/hero/hero-07.jpg" width="736" height="736" alt="Banderas de países latinoamericanos pintadas a mano"></li>
+          <li><img src="img/hero/hero-08.jpg" width="1256" height="620" alt="Indumentaria de fibras tejidas sobre maniquíes, y máscaras de animales al fondo, en una sala de museo"></li>
+          <li><img src="img/hero/hero-09.jpg" width="800" height="450" alt="Personas bailando con sombreros rosados y polleras floreadas en un salón"></li>
+          <li><img src="img/hero/hero-10.jpg" width="766" height="400" alt="Jóvenes sentadas con sombreros y ropa tradicional andina"></li>
+          <li><img src="img/hero/hero-11.jpg" width="600" height="354" alt="Hombres con gorros rojos tejidos, tejiendo al aire libre"></li>
+          <li><img src="img/hero/hero-12.jpg" width="960" height="640" alt="Mujer agitando una bandera frente a un público, de noche, en una plaza"></li>
+          <li><img src="img/hero/hero-13.jpg" width="695" height="441" alt="Barriletes gigantes de colores en un festival al aire libre"></li>
+          <li><img src="img/hero/hero-14.jpg" width="970" height="728" alt="Bailarines con bombos en un escenario"></li>
+          <li><img src="img/hero/hero-15.jpg" width="525" height="350" alt="Manos tejiendo en un telar con hilos amarillos"></li>
+          <li><img src="img/hero/hero-16.jpg" width="1256" height="620" alt="Manos tejiendo en un telar con hilos rojos, azules y negros, junto a una faja con guardas geométricas"></li>
+          <li><img src="img/hero/hero-17.jpg" width="700" height="420" alt="Cosechadora verde en un campo de algodón con las cápsulas abiertas, bajo un cielo azul"></li>
+          <li><img src="img/hero/hero-18.jpg" width="678" height="452" alt="Collares de cuentas de madera y de colores colgados de soportes de madera tallada"></li>
+        </ul>
+        <ul class="hero-grupo" aria-hidden="true">
+          <li><img src="img/hero/hero-01.jpg" width="528" height="519" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-02.jpg" width="863" height="900" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-03.jpg" width="719" height="723" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-04.jpg" width="1084" height="900" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-05.jpg" width="601" height="800" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-06.jpg" width="720" height="720" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-07.jpg" width="736" height="736" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-08.jpg" width="1256" height="620" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-09.jpg" width="800" height="450" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-10.jpg" width="766" height="400" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-11.jpg" width="600" height="354" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-12.jpg" width="960" height="640" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-13.jpg" width="695" height="441" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-14.jpg" width="970" height="728" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-15.jpg" width="525" height="350" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-16.jpg" width="1256" height="620" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-17.jpg" width="700" height="420" alt="" loading="lazy"></li>
+          <li><img src="img/hero/hero-18.jpg" width="678" height="452" alt="" loading="lazy"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       INDUSTRIAS: tira de nombres en movimiento (solo CSS)
+       Corre en el mismo sentido que la galería de fotos y se detiene al pasar
+       el mouse. Para sumar una industria: agregar un <li> en AMBOS grupos,
+       en el mismo lugar.
+       ==================================================================== -->
+  <section class="industrias" aria-label="Industrias que reúne el proyecto">
+    <div class="industrias-pista">
+      <ul class="industrias-grupo">
+          <li>Algodonera</li>
+          <li>Mobiliario</li>
+          <li>Iluminación</li>
+          <li>Industria electrónica</li>
+          <li>Electrodomésticos</li>
+          <li>Envases</li>
+          <li>Industria del transporte</li>
+          <li>Metalúrgica</li>
+          <li>Vajilla</li>
+      </ul>
+      <ul class="industrias-grupo" aria-hidden="true">
+          <li>Algodonera</li>
+          <li>Mobiliario</li>
+          <li>Iluminación</li>
+          <li>Industria electrónica</li>
+          <li>Electrodomésticos</li>
+          <li>Envases</li>
+          <li>Industria del transporte</li>
+          <li>Metalúrgica</li>
+          <li>Vajilla</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       MANIFIESTO
+       Borrador armado con la descripción del proyecto y el esquicio 2026.
+       Se reemplaza por el texto de la cátedra cuando esté listo.
+       ==================================================================== -->
+  <section class="manifiesto" id="manifiesto" aria-labelledby="manifiesto-titulo">
+    <div class="manifiesto-inner">
+      <h2 id="manifiesto-titulo" class="home-etiqueta">Manifiesto</h2>
+      <p class="manifiesto-lema">Conocé la industria latinoamericana que casi nunca se ve.</p>
+      <div class="manifiesto-texto">
+        <p>Materia Sur es un proyecto de investigación de cátedra. Reúne las industrias que Latinoamérica ya tiene y que casi nunca se ven, y las pone en un mapa histórico, social, cultural y político.</p>
+        <p>Pensamos el diseño desde los productos que usamos a diario y que construyen nuestra forma de ser y habitar la región.</p>
+        <p>Trabajamos en secuencia, entre estudiantes y docentes: primero relevamos, país por país, instituciones y cámaras sectoriales desde 1950; después documentamos cada producto en su propia ficha.</p>
+        <p>Luego ubicamos cada producto en su contexto, con su territorio, su época, su economía, su producción y su cultura. Así revalorizamos la producción industrial autóctona y la entendemos desde este lado sur del mundo.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================================================================
+     PIE GRANDE: contacto y soporte · enlaces · legales · copyright
+     ====================================================================== -->
+<footer class="home-pie">
+  <div class="home-pie-inner">
+    <h2 class="home-pie-etiqueta">Contacto y soporte</h2>
+    <a class="home-pie-contacto" href="mailto:soporte.materiasur@gmail.com">soporte.materiasur@gmail.com</a>
+
+    <div class="home-pie-columnas">
+      <nav aria-label="Secciones del sitio">
+        <h2 class="home-pie-etiqueta">Explorar</h2>
+        <ul class="home-pie-lista">
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="lineadetiempo.html">Línea de tiempo</a></li>
+          <li><a href="mapainteractivo.html">Mapa interactivo</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="home-pie-etiqueta">Legales</h2>
+        <ul class="home-pie-lista">
+          <li>Información legal</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="home-pie-base">
+    <p class="home-pie-copy">© 2026 Materia Sur.</p>
+    <a class="home-pie-subir" href="#inicio">
+      Volver arriba
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </a>
+  </div>
+</footer>
+</body>
+</html>

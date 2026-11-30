@@ -1,0 +1,2269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!--
+  ==========================================================================
+  MATERIA SUR — lineadetiempo.html
+
+  PASO 3 · Línea de tiempo por décadas (1950–2020) con todos los países.
+  Solo HTML + CSS. Estilos: stylesheet.css + seccion-02b (barra y pie) + seccion-30 (línea de tiempo).
+  Contenido: políticas públicas y eventos históricos. Los productos van en sus fichas.
+  ==========================================================================
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Línea de tiempo — Materia Sur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Montserrat:wght@500;600&display=swap">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<div id="page" class="site">
+  <a class="skip-link" href="#content">Ir al contenido</a>
+
+  <header id="masthead" class="ms-barra">
+    <div class="ms-barra-inner">
+      <a class="ms-inicio" href="index.html" aria-label="Ir al inicio">
+        <svg class="ms-icono" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h5v-5.5h3v5.5h5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <p class="ms-nombre">Materia Sur</p>
+
+      <!-- Menú móvil: casilla oculta + label (van antes de la navegación) -->
+      <input type="checkbox" id="menu-check" class="screen-reader-text">
+      <label class="ms-menu-toggle" for="menu-check">Menú</label>
+
+      <nav class="ms-nav" aria-label="Secciones">
+        <ul>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="lineadetiempo.html" aria-current="page">Línea de tiempo</a></li>
+          <li><a href="mapainteractivo.html">Mapa interactivo</a></li>
+        </ul>
+      </nav>
+
+      <!-- Buscador: lupa que despliega el campo de escritura (details/summary) -->
+      <details class="ms-buscar">
+        <summary aria-label="Buscar"><svg class="ms-icono" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15 15 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
+        <form role="search" action="index.html" method="get">
+          <label class="screen-reader-text" for="s">Buscar</label>
+          <input id="s" type="search" name="s" placeholder="Buscar…">
+        </form>
+      </details>
+    </div>
+  </header>
+
+  <main id="content" class="site-main">
+    <header class="page-header">
+      <h1>Línea de tiempo</h1>
+      <p class="page-lead">Consultá las políticas públicas y los eventos históricos disponibles por década y por país: elegí un país junto a cada año.</p>
+    </header>
+
+    <ol class="timeline-decadas" aria-label="Décadas">
+        <li class="decada" id="decada-1950">
+          <!-- Estado: un botón de opción por país. "ninguno" = nada elegido (entradas ocultas). -->
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-ninguno" value="" aria-label="Ocultar las entradas de 1950" checked>
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-argentina" value="argentina">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-bolivia" value="bolivia">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-brasil" value="brasil">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-chile" value="chile">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-colombia" value="colombia">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-costa-rica" value="costa-rica">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-cuba" value="cuba">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-ecuador" value="ecuador">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-el-salvador" value="el-salvador">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-guatemala" value="guatemala">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-haiti" value="haiti">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-honduras" value="honduras">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-mexico" value="mexico">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-nicaragua" value="nicaragua">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-panama" value="panama">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-paraguay" value="paraguay">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-peru" value="peru">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-republica-dominicana" value="republica-dominicana">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-uruguay" value="uruguay">
+          <input class="radio-oculto" type="radio" name="d1950" id="d1950-venezuela" value="venezuela">
+
+          <div class="decada-rueda">
+            <div class="decada-circulo">
+              <h2 class="decada-anio">1950</h2>
+            </div>
+            <label class="pais" for="d1950-argentina" data-p="argentina" style="--i:0">Argentina</label>
+            <label class="pais" for="d1950-bolivia" data-p="bolivia" style="--i:1">Bolivia</label>
+            <label class="pais" for="d1950-brasil" data-p="brasil" style="--i:2">Brasil</label>
+            <label class="pais" for="d1950-chile" data-p="chile" style="--i:3">Chile</label>
+            <label class="pais" for="d1950-colombia" data-p="colombia" style="--i:4">Colombia</label>
+            <label class="pais" for="d1950-costa-rica" data-p="costa-rica" style="--i:5">Costa Rica</label>
+            <label class="pais" for="d1950-cuba" data-p="cuba" style="--i:6">Cuba</label>
+            <label class="pais" for="d1950-ecuador" data-p="ecuador" style="--i:7">Ecuador</label>
+            <label class="pais" for="d1950-el-salvador" data-p="el-salvador" style="--i:8">El Salvador</label>
+            <label class="pais" for="d1950-guatemala" data-p="guatemala" style="--i:9">Guatemala</label>
+            <label class="pais" for="d1950-haiti" data-p="haiti" style="--i:10">Haití</label>
+            <label class="pais" for="d1950-honduras" data-p="honduras" style="--i:11">Honduras</label>
+            <label class="pais" for="d1950-mexico" data-p="mexico" style="--i:12">México</label>
+            <label class="pais" for="d1950-nicaragua" data-p="nicaragua" style="--i:13">Nicaragua</label>
+            <label class="pais" for="d1950-panama" data-p="panama" style="--i:14">Panamá</label>
+            <label class="pais" for="d1950-paraguay" data-p="paraguay" style="--i:15">Paraguay</label>
+            <label class="pais" for="d1950-peru" data-p="peru" style="--i:16">Perú</label>
+            <label class="pais" for="d1950-republica-dominicana" data-p="republica-dominicana" style="--i:17">República<br>Dominicana</label>
+            <label class="pais" for="d1950-uruguay" data-p="uruguay" style="--i:18">Uruguay</label>
+            <label class="pais" for="d1950-venezuela" data-p="venezuela" style="--i:19">Venezuela</label>
+          </div>
+
+          <div class="decada-panel">
+            <section class="grupo" data-p="argentina" aria-labelledby="d1950-argentina-t">
+              <h3 class="grupo-titulo" id="d1950-argentina-t"><img class="bandera" src="img/banderas/argentina.svg" width="36" height="27" alt="" loading="lazy"> Argentina <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="argentina-1955-revolucion-libertadora">
+                  <p class="entrada-meta"><time datetime="1955-09-16">16 de septiembre de 1955</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Revolución Libertadora</h4>
+                  <p>En septiembre, un golpe cívico-militar derroca a Juan Domingo Perón.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="bolivia" aria-labelledby="d1950-bolivia-t">
+              <h3 class="grupo-titulo" id="d1950-bolivia-t"><img class="bandera" src="img/banderas/bolivia.svg" width="36" height="27" alt="" loading="lazy"> Bolivia <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="bolivia-1952-nacionalizacion-de-las-minas">
+                  <p class="entrada-meta"><time datetime="1952-10-31">31 de octubre de 1952</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nacionalización de las minas</h4>
+                  <p>Tras la Revolución Nacional de abril, el 31 de octubre se nacionalizan las grandes minas de estaño y se crea COMIBOL.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="brasil" aria-labelledby="d1950-brasil-t">
+              <h3 class="grupo-titulo" id="d1950-brasil-t"><img class="bandera" src="img/banderas/brasil.svg" width="36" height="27" alt="" loading="lazy"> Brasil <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="brasil-1953-creacion-de-petrobras">
+                  <p class="entrada-meta"><time datetime="1953-10-03">3 de octubre de 1953</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Creación de Petrobras</h4>
+                  <p>Se crea la empresa estatal con el monopolio de la exploración y refinación de petróleo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="chile" aria-labelledby="d1950-chile-t">
+              <h3 class="grupo-titulo" id="d1950-chile-t"><img class="bandera" src="img/banderas/chile.svg" width="36" height="27" alt="" loading="lazy"> Chile <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="chile-1958-derogacion-de-la-ley-de-defensa-de-la-democracia">
+                  <p class="entrada-meta"><time datetime="1958">1958</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Derogación de la Ley de Defensa de la Democracia</h4>
+                  <p>Se deroga la ley que proscribía al Partido Comunista, que recupera su legalidad.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="colombia" aria-labelledby="d1950-colombia-t">
+              <h3 class="grupo-titulo" id="d1950-colombia-t"><img class="bandera" src="img/banderas/colombia.svg" width="36" height="27" alt="" loading="lazy"> Colombia <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="colombia-1957-plebiscito-del-frente-nacional">
+                  <p class="entrada-meta"><time datetime="1957-12-01">1 de diciembre de 1957</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Plebiscito del Frente Nacional</h4>
+                  <p>Se aprueba el pacto de alternancia entre liberales y conservadores y las mujeres votan por primera vez.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="costa-rica" aria-labelledby="d1950-costa-rica-t">
+              <h3 class="grupo-titulo" id="d1950-costa-rica-t"><img class="bandera" src="img/banderas/costa-rica.svg" width="36" height="27" alt="" loading="lazy"> Costa Rica <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="costa-rica-1955-invasion-de-enero-de-1955">
+                  <p class="entrada-meta"><time datetime="1955-01-11">11 de enero de 1955</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Invasión de enero de 1955</h4>
+                  <p>Fuerzas opositoras que partieron desde Nicaragua invaden el país; la OEA interviene y el conflicto termina.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="cuba" aria-labelledby="d1950-cuba-t">
+              <h3 class="grupo-titulo" id="d1950-cuba-t"><img class="bandera" src="img/banderas/cuba.svg" width="36" height="27" alt="" loading="lazy"> Cuba <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="cuba-1959-triunfo-de-la-revolucion">
+                  <p class="entrada-meta"><time datetime="1959-01-01">1 de enero de 1959</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Triunfo de la Revolución</h4>
+                  <p>El 1 de enero cae el gobierno de Fulgencio Batista y asume el nuevo gobierno revolucionario.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="ecuador" aria-labelledby="d1950-ecuador-t">
+              <h3 class="grupo-titulo" id="d1950-ecuador-t"><img class="bandera" src="img/banderas/ecuador.svg" width="36" height="27" alt="" loading="lazy"> Ecuador <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="ecuador-1952-auge-bananero">
+                  <p class="entrada-meta"><time datetime="1952">1952</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Auge bananero</h4>
+                  <p>Ecuador se convierte en el principal exportador mundial de banano, con un fuerte crecimiento económico.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="el-salvador" aria-labelledby="d1950-el-salvador-t">
+              <h3 class="grupo-titulo" id="d1950-el-salvador-t"><img class="bandera" src="img/banderas/el-salvador.svg" width="36" height="27" alt="" loading="lazy"> El Salvador <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="el-salvador-1950-constitucion-de-1950">
+                  <p class="entrada-meta"><time datetime="1950-09-07">7 de septiembre de 1950</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Constitución de 1950</h4>
+                  <p>Una nueva Constitución incorpora derechos laborales y sociales tras la revolución de 1948.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="guatemala" aria-labelledby="d1950-guatemala-t">
+              <h3 class="grupo-titulo" id="d1950-guatemala-t"><img class="bandera" src="img/banderas/guatemala.svg" width="36" height="27" alt="" loading="lazy"> Guatemala <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="guatemala-1952-decreto-900-reforma-agraria">
+                  <p class="entrada-meta"><time datetime="1952-06-17">17 de junio de 1952</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Decreto 900: Reforma Agraria</h4>
+                  <p>Expropia tierras ociosas de grandes propiedades para repartirlas entre familias campesinas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="haiti" aria-labelledby="d1950-haiti-t">
+              <h3 class="grupo-titulo" id="d1950-haiti-t"><img class="bandera" src="img/banderas/haiti.svg" width="36" height="27" alt="" loading="lazy"> Haití <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="haiti-1957-eleccion-de-francois-duvalier">
+                  <p class="entrada-meta"><time datetime="1957-09-22">22 de septiembre de 1957</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elección de François Duvalier</h4>
+                  <p>Duvalier gana las elecciones de septiembre y comienza una dictadura de casi tres décadas junto a su hijo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="honduras" aria-labelledby="d1950-honduras-t">
+              <h3 class="grupo-titulo" id="d1950-honduras-t"><img class="bandera" src="img/banderas/honduras.svg" width="36" height="27" alt="" loading="lazy"> Honduras <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="honduras-1954-huelga-general-bananera">
+                  <p class="entrada-meta"><time datetime="1954-05-02">2 de mayo de 1954</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Huelga general bananera</h4>
+                  <p>Una huelga de más de dos meses contra las compañías fruteras impulsa el movimiento sindical y la legislación laboral.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="mexico" aria-labelledby="d1950-mexico-t">
+              <h3 class="grupo-titulo" id="d1950-mexico-t"><img class="bandera" src="img/banderas/mexico.svg" width="36" height="27" alt="" loading="lazy"> México <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="mexico-1953-derecho-al-voto-de-las-mujeres">
+                  <p class="entrada-meta"><time datetime="1953-10-17">17 de octubre de 1953</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Derecho al voto de las mujeres</h4>
+                  <p>La reforma constitucional reconoce a las mujeres el derecho a votar y ser elegidas en elecciones federales.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="nicaragua" aria-labelledby="d1950-nicaragua-t">
+              <h3 class="grupo-titulo" id="d1950-nicaragua-t"><img class="bandera" src="img/banderas/nicaragua.svg" width="36" height="27" alt="" loading="lazy"> Nicaragua <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="nicaragua-1956-asesinato-de-anastasio-somoza-garcia">
+                  <p class="entrada-meta"><time datetime="1956-09-21">21 de septiembre de 1956</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Asesinato de Anastasio Somoza García</h4>
+                  <p>Es herido en un atentado en León en septiembre y muere días después; sus hijos continúan la dinastía.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="panama" aria-labelledby="d1950-panama-t">
+              <h3 class="grupo-titulo" id="d1950-panama-t"><img class="bandera" src="img/banderas/panama.svg" width="36" height="27" alt="" loading="lazy"> Panamá <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="panama-1959-marchas-por-la-bandera">
+                  <p class="entrada-meta"><time datetime="1959-11-03">3 de noviembre de 1959</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Marchas por la bandera</h4>
+                  <p>En noviembre, manifestaciones reclaman izar la bandera panameña en la Zona del Canal.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="paraguay" aria-labelledby="d1950-paraguay-t">
+              <h3 class="grupo-titulo" id="d1950-paraguay-t"><img class="bandera" src="img/banderas/paraguay.svg" width="36" height="27" alt="" loading="lazy"> Paraguay <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="paraguay-1954-golpe-de-alfredo-stroessner">
+                  <p class="entrada-meta"><time datetime="1954-05-04">4 de mayo de 1954</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Golpe de Alfredo Stroessner</h4>
+                  <p>En mayo, un golpe militar lleva a Stroessner al poder, que ejerce hasta 1989.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="peru" aria-labelledby="d1950-peru-t">
+              <h3 class="grupo-titulo" id="d1950-peru-t"><img class="bandera" src="img/banderas/peru.svg" width="36" height="27" alt="" loading="lazy"> Perú <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="peru-1955-voto-femenino">
+                  <p class="entrada-meta"><time datetime="1955-09-07">7 de septiembre de 1955</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Voto femenino</h4>
+                  <p>Se reconoce el derecho de las mujeres a votar; lo ejercen por primera vez en 1956.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="republica-dominicana" aria-labelledby="d1950-republica-dominicana-t">
+              <h3 class="grupo-titulo" id="d1950-republica-dominicana-t"><img class="bandera" src="img/banderas/republica-dominicana.svg" width="36" height="27" alt="" loading="lazy"> República Dominicana <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="republica-dominicana-1956-desaparicion-de-jesus-de-galindez">
+                  <p class="entrada-meta"><time datetime="1956-03-12">12 de marzo de 1956</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Desaparición de Jesús de Galíndez</h4>
+                  <p>El intelectual vasco desaparece en Nueva York, en un caso asociado a la dictadura de Trujillo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="uruguay" aria-labelledby="d1950-uruguay-t">
+              <h3 class="grupo-titulo" id="d1950-uruguay-t"><img class="bandera" src="img/banderas/uruguay.svg" width="36" height="27" alt="" loading="lazy"> Uruguay <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="uruguay-1951-reforma-constitucional-del-colegiado">
+                  <p class="entrada-meta"><time datetime="1951-12-16">16 de diciembre de 1951</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Reforma constitucional del Colegiado</h4>
+                  <p>Un plebiscito reemplaza la presidencia por un Consejo Nacional de Gobierno colegiado.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="venezuela" aria-labelledby="d1950-venezuela-t">
+              <h3 class="grupo-titulo" id="d1950-venezuela-t"><img class="bandera" src="img/banderas/venezuela.svg" width="36" height="27" alt="" loading="lazy"> Venezuela <span>1950</span></h3>
+              <label class="grupo-cerrar" for="d1950-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="venezuela-1958-caida-de-marcos-perez-jimenez">
+                  <p class="entrada-meta"><time datetime="1958-01-23">23 de enero de 1958</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Caída de Marcos Pérez Jiménez</h4>
+                  <p>El 23 de enero termina la dictadura militar y el país vuelve a la democracia.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </li>
+        <li class="decada" id="decada-1960">
+          <!-- Estado: un botón de opción por país. "ninguno" = nada elegido (entradas ocultas). -->
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-ninguno" value="" aria-label="Ocultar las entradas de 1960" checked>
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-argentina" value="argentina">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-bolivia" value="bolivia">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-brasil" value="brasil">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-chile" value="chile">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-colombia" value="colombia">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-costa-rica" value="costa-rica">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-cuba" value="cuba">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-ecuador" value="ecuador">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-el-salvador" value="el-salvador">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-guatemala" value="guatemala">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-haiti" value="haiti">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-honduras" value="honduras">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-mexico" value="mexico">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-nicaragua" value="nicaragua">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-panama" value="panama">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-paraguay" value="paraguay">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-peru" value="peru">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-republica-dominicana" value="republica-dominicana">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-uruguay" value="uruguay">
+          <input class="radio-oculto" type="radio" name="d1960" id="d1960-venezuela" value="venezuela">
+
+          <div class="decada-rueda">
+            <div class="decada-circulo">
+              <h2 class="decada-anio">1960</h2>
+            </div>
+            <label class="pais" for="d1960-argentina" data-p="argentina" style="--i:0">Argentina</label>
+            <label class="pais" for="d1960-bolivia" data-p="bolivia" style="--i:1">Bolivia</label>
+            <label class="pais" for="d1960-brasil" data-p="brasil" style="--i:2">Brasil</label>
+            <label class="pais" for="d1960-chile" data-p="chile" style="--i:3">Chile</label>
+            <label class="pais" for="d1960-colombia" data-p="colombia" style="--i:4">Colombia</label>
+            <label class="pais" for="d1960-costa-rica" data-p="costa-rica" style="--i:5">Costa Rica</label>
+            <label class="pais" for="d1960-cuba" data-p="cuba" style="--i:6">Cuba</label>
+            <label class="pais" for="d1960-ecuador" data-p="ecuador" style="--i:7">Ecuador</label>
+            <label class="pais" for="d1960-el-salvador" data-p="el-salvador" style="--i:8">El Salvador</label>
+            <label class="pais" for="d1960-guatemala" data-p="guatemala" style="--i:9">Guatemala</label>
+            <label class="pais" for="d1960-haiti" data-p="haiti" style="--i:10">Haití</label>
+            <label class="pais" for="d1960-honduras" data-p="honduras" style="--i:11">Honduras</label>
+            <label class="pais" for="d1960-mexico" data-p="mexico" style="--i:12">México</label>
+            <label class="pais" for="d1960-nicaragua" data-p="nicaragua" style="--i:13">Nicaragua</label>
+            <label class="pais" for="d1960-panama" data-p="panama" style="--i:14">Panamá</label>
+            <label class="pais" for="d1960-paraguay" data-p="paraguay" style="--i:15">Paraguay</label>
+            <label class="pais" for="d1960-peru" data-p="peru" style="--i:16">Perú</label>
+            <label class="pais" for="d1960-republica-dominicana" data-p="republica-dominicana" style="--i:17">República<br>Dominicana</label>
+            <label class="pais" for="d1960-uruguay" data-p="uruguay" style="--i:18">Uruguay</label>
+            <label class="pais" for="d1960-venezuela" data-p="venezuela" style="--i:19">Venezuela</label>
+          </div>
+
+          <div class="decada-panel">
+            <section class="grupo" data-p="argentina" aria-labelledby="d1960-argentina-t">
+              <h3 class="grupo-titulo" id="d1960-argentina-t"><img class="bandera" src="img/banderas/argentina.svg" width="36" height="27" alt="" loading="lazy"> Argentina <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="argentina-1969-cordobazo">
+                  <p class="entrada-meta"><time datetime="1969-05-29">29 de mayo de 1969</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Cordobazo</h4>
+                  <p>En mayo, una protesta obrera y estudiantil sacude a Córdoba y debilita al gobierno de Onganía.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="bolivia" aria-labelledby="d1960-bolivia-t">
+              <h3 class="grupo-titulo" id="d1960-bolivia-t"><img class="bandera" src="img/banderas/bolivia.svg" width="36" height="27" alt="" loading="lazy"> Bolivia <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="bolivia-1964-golpe-de-estado-de-rene-barrientos">
+                  <p class="entrada-meta"><time datetime="1964-11-04">4 de noviembre de 1964</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Golpe de Estado de René Barrientos</h4>
+                  <p>En noviembre, un golpe militar derroca a Víctor Paz Estenssoro.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="brasil" aria-labelledby="d1960-brasil-t">
+              <h3 class="grupo-titulo" id="d1960-brasil-t"><img class="bandera" src="img/banderas/brasil.svg" width="36" height="27" alt="" loading="lazy"> Brasil <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="brasil-1960-inauguracion-de-brasilia">
+                  <p class="entrada-meta"><time datetime="1960-04-21">21 de abril de 1960</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Inauguración de Brasilia</h4>
+                  <p>El 21 de abril la nueva capital, proyectada por Lucio Costa y Oscar Niemeyer, reemplaza a Río de Janeiro.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="chile" aria-labelledby="d1960-chile-t">
+              <h3 class="grupo-titulo" id="d1960-chile-t"><img class="bandera" src="img/banderas/chile.svg" width="36" height="27" alt="" loading="lazy"> Chile <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="chile-1967-ley-de-reforma-agraria">
+                  <p class="entrada-meta"><time datetime="1967-07-28">28 de julio de 1967</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley de Reforma Agraria</h4>
+                  <p>Durante el gobierno de Frei Montalva se promulga la ley que acelera la expropiación y el reparto de tierras.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="colombia" aria-labelledby="d1960-colombia-t">
+              <h3 class="grupo-titulo" id="d1960-colombia-t"><img class="bandera" src="img/banderas/colombia.svg" width="36" height="27" alt="" loading="lazy"> Colombia <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="colombia-1961-ley-135-de-reforma-social-agraria">
+                  <p class="entrada-meta"><time datetime="1961-12-15">15 de diciembre de 1961</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley 135 de Reforma Social Agraria</h4>
+                  <p>Crea el INCORA para redistribuir tierras y modernizar el campo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="costa-rica" aria-labelledby="d1960-costa-rica-t">
+              <h3 class="grupo-titulo" id="d1960-costa-rica-t"><img class="bandera" src="img/banderas/costa-rica.svg" width="36" height="27" alt="" loading="lazy"> Costa Rica <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="costa-rica-1963-ingreso-al-mercado-comun-centroamericano">
+                  <p class="entrada-meta"><time datetime="1963">1963</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ingreso al Mercado Común Centroamericano</h4>
+                  <p>Costa Rica se suma al MCCA e impulsa su industrialización por sustitución de importaciones.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="cuba" aria-labelledby="d1960-cuba-t">
+              <h3 class="grupo-titulo" id="d1960-cuba-t"><img class="bandera" src="img/banderas/cuba.svg" width="36" height="27" alt="" loading="lazy"> Cuba <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="cuba-1961-campana-nacional-de-alfabetizacion">
+                  <p class="entrada-meta"><time datetime="1961-01">enero de 1961</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Campaña Nacional de Alfabetización</h4>
+                  <p>Brigadistas voluntarios recorren el país y Cuba se declara territorio libre de analfabetismo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="ecuador" aria-labelledby="d1960-ecuador-t">
+              <h3 class="grupo-titulo" id="d1960-ecuador-t"><img class="bandera" src="img/banderas/ecuador.svg" width="36" height="27" alt="" loading="lazy"> Ecuador <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="ecuador-1964-primera-ley-de-reforma-agraria">
+                  <p class="entrada-meta"><time datetime="1964-07-11">11 de julio de 1964</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Primera Ley de Reforma Agraria</h4>
+                  <p>Busca eliminar el huasipungo y redistribuir tierras de las haciendas de la sierra.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="el-salvador" aria-labelledby="d1960-el-salvador-t">
+              <h3 class="grupo-titulo" id="d1960-el-salvador-t"><img class="bandera" src="img/banderas/el-salvador.svg" width="36" height="27" alt="" loading="lazy"> El Salvador <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="el-salvador-1969-guerra-de-las-cien-horas">
+                  <p class="entrada-meta"><time datetime="1969-07-14">14 de julio de 1969</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Guerra de las Cien Horas</h4>
+                  <p>Conflicto armado con Honduras en julio, con consecuencias para el Mercado Común Centroamericano.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="guatemala" aria-labelledby="d1960-guatemala-t">
+              <h3 class="grupo-titulo" id="d1960-guatemala-t"><img class="bandera" src="img/banderas/guatemala.svg" width="36" height="27" alt="" loading="lazy"> Guatemala <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="guatemala-1960-inicio-del-conflicto-armado-interno">
+                  <p class="entrada-meta"><time datetime="1960-11-13">13 de noviembre de 1960</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Inicio del conflicto armado interno</h4>
+                  <p>Una sublevación de oficiales en noviembre marca el comienzo de más de tres décadas de conflicto.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="haiti" aria-labelledby="d1960-haiti-t">
+              <h3 class="grupo-titulo" id="d1960-haiti-t"><img class="bandera" src="img/banderas/haiti.svg" width="36" height="27" alt="" loading="lazy"> Haití <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="haiti-1964-presidencia-vitalicia">
+                  <p class="entrada-meta"><time datetime="1964-06">junio de 1964</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Presidencia vitalicia</h4>
+                  <p>Duvalier se hace proclamar presidente vitalicio mediante un plebiscito.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="honduras" aria-labelledby="d1960-honduras-t">
+              <h3 class="grupo-titulo" id="d1960-honduras-t"><img class="bandera" src="img/banderas/honduras.svg" width="36" height="27" alt="" loading="lazy"> Honduras <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="honduras-1969-guerra-con-el-salvador">
+                  <p class="entrada-meta"><time datetime="1969-07-14">14 de julio de 1969</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Guerra con El Salvador</h4>
+                  <p>Un conflicto armado de pocos días, tras partidos clasificatorios al Mundial, termina con la mediación de la OEA.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="mexico" aria-labelledby="d1960-mexico-t">
+              <h3 class="grupo-titulo" id="d1960-mexico-t"><img class="bandera" src="img/banderas/mexico.svg" width="36" height="27" alt="" loading="lazy"> México <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="mexico-1968-movimiento-estudiantil-y-tlatelolco">
+                  <p class="entrada-meta"><time datetime="1968-10-02">2 de octubre de 1968</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Movimiento estudiantil y Tlatelolco</h4>
+                  <p>Las protestas estudiantiles culminan el 2 de octubre en la masacre de la Plaza de las Tres Culturas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="nicaragua" aria-labelledby="d1960-nicaragua-t">
+              <h3 class="grupo-titulo" id="d1960-nicaragua-t"><img class="bandera" src="img/banderas/nicaragua.svg" width="36" height="27" alt="" loading="lazy"> Nicaragua <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="nicaragua-1961-fundacion-del-fsln">
+                  <p class="entrada-meta"><time datetime="1961-07">julio de 1961</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Fundación del FSLN</h4>
+                  <p>Carlos Fonseca, Tomás Borge y Silvio Mayorga fundan el Frente Sandinista de Liberación Nacional.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="panama" aria-labelledby="d1960-panama-t">
+              <h3 class="grupo-titulo" id="d1960-panama-t"><img class="bandera" src="img/banderas/panama.svg" width="36" height="27" alt="" loading="lazy"> Panamá <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="panama-1964-dia-de-los-martires">
+                  <p class="entrada-meta"><time datetime="1964-01-09">9 de enero de 1964</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Día de los Mártires</h4>
+                  <p>Los disturbios del 9 de enero por la bandera dejan decenas de muertos y llevan a romper relaciones con Estados Unidos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="paraguay" aria-labelledby="d1960-paraguay-t">
+              <h3 class="grupo-titulo" id="d1960-paraguay-t"><img class="bandera" src="img/banderas/paraguay.svg" width="36" height="27" alt="" loading="lazy"> Paraguay <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="paraguay-1967-constitucion-de-1967">
+                  <p class="entrada-meta"><time datetime="1967-08-25">25 de agosto de 1967</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Constitución de 1967</h4>
+                  <p>Se aprueba una nueva Constitución que permite la reelección presidencial.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="peru" aria-labelledby="d1960-peru-t">
+              <h3 class="grupo-titulo" id="d1960-peru-t"><img class="bandera" src="img/banderas/peru.svg" width="36" height="27" alt="" loading="lazy"> Perú <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="peru-1969-reforma-agraria">
+                  <p class="entrada-meta"><time datetime="1969-06-24">24 de junio de 1969</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Reforma Agraria</h4>
+                  <p>El gobierno militar de Velasco decreta la expropiación de haciendas y su entrega a cooperativas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="republica-dominicana" aria-labelledby="d1960-republica-dominicana-t">
+              <h3 class="grupo-titulo" id="d1960-republica-dominicana-t"><img class="bandera" src="img/banderas/republica-dominicana.svg" width="36" height="27" alt="" loading="lazy"> República Dominicana <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="republica-dominicana-1961-asesinato-de-rafael-trujillo">
+                  <p class="entrada-meta"><time datetime="1961-05-30">30 de mayo de 1961</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Asesinato de Rafael Trujillo</h4>
+                  <p>Es asesinado el 30 de mayo; termina una dictadura de más de tres décadas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="uruguay" aria-labelledby="d1960-uruguay-t">
+              <h3 class="grupo-titulo" id="d1960-uruguay-t"><img class="bandera" src="img/banderas/uruguay.svg" width="36" height="27" alt="" loading="lazy"> Uruguay <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="uruguay-1967-constitucion-de-1967">
+                  <p class="entrada-meta"><time datetime="1967-02-15">15 de febrero de 1967</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Constitución de 1967</h4>
+                  <p>Restablece el Poder Ejecutivo unipersonal y fortalece sus atribuciones.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="venezuela" aria-labelledby="d1960-venezuela-t">
+              <h3 class="grupo-titulo" id="d1960-venezuela-t"><img class="bandera" src="img/banderas/venezuela.svg" width="36" height="27" alt="" loading="lazy"> Venezuela <span>1960</span></h3>
+              <label class="grupo-cerrar" for="d1960-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="venezuela-1961-constitucion-de-1961">
+                  <p class="entrada-meta"><time datetime="1961-01-23">23 de enero de 1961</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Constitución de 1961</h4>
+                  <p>Se promulga la Constitución que regirá hasta 1999.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </li>
+        <li class="decada" id="decada-1970">
+          <!-- Estado: un botón de opción por país. "ninguno" = nada elegido (entradas ocultas). -->
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-ninguno" value="" aria-label="Ocultar las entradas de 1970" checked>
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-argentina" value="argentina">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-bolivia" value="bolivia">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-brasil" value="brasil">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-chile" value="chile">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-colombia" value="colombia">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-costa-rica" value="costa-rica">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-cuba" value="cuba">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-ecuador" value="ecuador">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-el-salvador" value="el-salvador">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-guatemala" value="guatemala">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-haiti" value="haiti">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-honduras" value="honduras">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-mexico" value="mexico">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-nicaragua" value="nicaragua">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-panama" value="panama">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-paraguay" value="paraguay">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-peru" value="peru">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-republica-dominicana" value="republica-dominicana">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-uruguay" value="uruguay">
+          <input class="radio-oculto" type="radio" name="d1970" id="d1970-venezuela" value="venezuela">
+
+          <div class="decada-rueda">
+            <div class="decada-circulo">
+              <h2 class="decada-anio">1970</h2>
+            </div>
+            <label class="pais" for="d1970-argentina" data-p="argentina" style="--i:0">Argentina</label>
+            <label class="pais" for="d1970-bolivia" data-p="bolivia" style="--i:1">Bolivia</label>
+            <label class="pais" for="d1970-brasil" data-p="brasil" style="--i:2">Brasil</label>
+            <label class="pais" for="d1970-chile" data-p="chile" style="--i:3">Chile</label>
+            <label class="pais" for="d1970-colombia" data-p="colombia" style="--i:4">Colombia</label>
+            <label class="pais" for="d1970-costa-rica" data-p="costa-rica" style="--i:5">Costa Rica</label>
+            <label class="pais" for="d1970-cuba" data-p="cuba" style="--i:6">Cuba</label>
+            <label class="pais" for="d1970-ecuador" data-p="ecuador" style="--i:7">Ecuador</label>
+            <label class="pais" for="d1970-el-salvador" data-p="el-salvador" style="--i:8">El Salvador</label>
+            <label class="pais" for="d1970-guatemala" data-p="guatemala" style="--i:9">Guatemala</label>
+            <label class="pais" for="d1970-haiti" data-p="haiti" style="--i:10">Haití</label>
+            <label class="pais" for="d1970-honduras" data-p="honduras" style="--i:11">Honduras</label>
+            <label class="pais" for="d1970-mexico" data-p="mexico" style="--i:12">México</label>
+            <label class="pais" for="d1970-nicaragua" data-p="nicaragua" style="--i:13">Nicaragua</label>
+            <label class="pais" for="d1970-panama" data-p="panama" style="--i:14">Panamá</label>
+            <label class="pais" for="d1970-paraguay" data-p="paraguay" style="--i:15">Paraguay</label>
+            <label class="pais" for="d1970-peru" data-p="peru" style="--i:16">Perú</label>
+            <label class="pais" for="d1970-republica-dominicana" data-p="republica-dominicana" style="--i:17">República<br>Dominicana</label>
+            <label class="pais" for="d1970-uruguay" data-p="uruguay" style="--i:18">Uruguay</label>
+            <label class="pais" for="d1970-venezuela" data-p="venezuela" style="--i:19">Venezuela</label>
+          </div>
+
+          <div class="decada-panel">
+            <section class="grupo" data-p="argentina" aria-labelledby="d1970-argentina-t">
+              <h3 class="grupo-titulo" id="d1970-argentina-t"><img class="bandera" src="img/banderas/argentina.svg" width="36" height="27" alt="" loading="lazy"> Argentina <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="argentina-1976-golpe-de-estado">
+                  <p class="entrada-meta"><time datetime="1976-03-24">24 de marzo de 1976</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Golpe de Estado</h4>
+                  <p>El 24 de marzo una junta militar toma el poder e inicia la última dictadura.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="bolivia" aria-labelledby="d1970-bolivia-t">
+              <h3 class="grupo-titulo" id="d1970-bolivia-t"><img class="bandera" src="img/banderas/bolivia.svg" width="36" height="27" alt="" loading="lazy"> Bolivia <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="bolivia-1971-golpe-de-hugo-banzer">
+                  <p class="entrada-meta"><time datetime="1971-08-21">21 de agosto de 1971</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Golpe de Hugo Banzer</h4>
+                  <p>En agosto, Banzer toma el poder e inicia siete años de gobierno militar.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="brasil" aria-labelledby="d1970-brasil-t">
+              <h3 class="grupo-titulo" id="d1970-brasil-t"><img class="bandera" src="img/banderas/brasil.svg" width="36" height="27" alt="" loading="lazy"> Brasil <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="brasil-1979-ley-de-amnistia">
+                  <p class="entrada-meta"><time datetime="1979-08-28">28 de agosto de 1979</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley de Amnistía</h4>
+                  <p>Se aprueba en agosto una amnistía que permite el regreso de los exiliados políticos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="chile" aria-labelledby="d1970-chile-t">
+              <h3 class="grupo-titulo" id="d1970-chile-t"><img class="bandera" src="img/banderas/chile.svg" width="36" height="27" alt="" loading="lazy"> Chile <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="chile-1971-nacionalizacion-del-cobre">
+                  <p class="entrada-meta"><time datetime="1971-07-11">11 de julio de 1971</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nacionalización del cobre</h4>
+                  <p>El Congreso aprueba en julio, por unanimidad, la nacionalización de la gran minería del cobre.</p>
+                </li>
+                <li class="entrada" data-slug="chile-1973-golpe-de-estado">
+                  <p class="entrada-meta"><time datetime="1973-09-11">11 de septiembre de 1973</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Golpe de Estado</h4>
+                  <p>El 11 de septiembre se derroca al gobierno de Salvador Allende y comienza la dictadura de Augusto Pinochet.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="colombia" aria-labelledby="d1970-colombia-t">
+              <h3 class="grupo-titulo" id="d1970-colombia-t"><img class="bandera" src="img/banderas/colombia.svg" width="36" height="27" alt="" loading="lazy"> Colombia <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="colombia-1977-paro-civico-nacional">
+                  <p class="entrada-meta"><time datetime="1977-09-14">14 de septiembre de 1977</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Paro cívico nacional</h4>
+                  <p>El 14 de septiembre una jornada de paro nacional paraliza el país en protesta por el costo de vida.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="costa-rica" aria-labelledby="d1970-costa-rica-t">
+              <h3 class="grupo-titulo" id="d1970-costa-rica-t"><img class="bandera" src="img/banderas/costa-rica.svg" width="36" height="27" alt="" loading="lazy"> Costa Rica <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="costa-rica-1972-creacion-de-codesa">
+                  <p class="entrada-meta"><time datetime="1972">1972</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Creación de CODESA</h4>
+                  <p>Se crea la Corporación Costarricense de Desarrollo, un holding estatal para impulsar proyectos industriales.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="cuba" aria-labelledby="d1970-cuba-t">
+              <h3 class="grupo-titulo" id="d1970-cuba-t"><img class="bandera" src="img/banderas/cuba.svg" width="36" height="27" alt="" loading="lazy"> Cuba <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="cuba-1976-constitucion-socialista">
+                  <p class="entrada-meta"><time datetime="1976-02-24">24 de febrero de 1976</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Constitución socialista</h4>
+                  <p>Una nueva Constitución aprobada por referéndum institucionaliza el sistema político del país.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="ecuador" aria-labelledby="d1970-ecuador-t">
+              <h3 class="grupo-titulo" id="d1970-ecuador-t"><img class="bandera" src="img/banderas/ecuador.svg" width="36" height="27" alt="" loading="lazy"> Ecuador <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="ecuador-1972-comienza-la-exportacion-de-petroleo">
+                  <p class="entrada-meta"><time datetime="1972-08-17">17 de agosto de 1972</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Comienza la exportación de petróleo</h4>
+                  <p>Ecuador inicia en agosto las exportaciones de crudo amazónico y cambia su economía.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="el-salvador" aria-labelledby="d1970-el-salvador-t">
+              <h3 class="grupo-titulo" id="d1970-el-salvador-t"><img class="bandera" src="img/banderas/el-salvador.svg" width="36" height="27" alt="" loading="lazy"> El Salvador <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="el-salvador-1979-golpe-de-estado-de-octubre">
+                  <p class="entrada-meta"><time datetime="1979-10-15">15 de octubre de 1979</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Golpe de Estado de octubre</h4>
+                  <p>Un golpe derroca al presidente Carlos Humberto Romero y se forma una junta cívico-militar.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="guatemala" aria-labelledby="d1970-guatemala-t">
+              <h3 class="grupo-titulo" id="d1970-guatemala-t"><img class="bandera" src="img/banderas/guatemala.svg" width="36" height="27" alt="" loading="lazy"> Guatemala <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="guatemala-1976-terremoto-del-4-de-febrero">
+                  <p class="entrada-meta"><time datetime="1976-02-04">4 de febrero de 1976</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Terremoto del 4 de febrero</h4>
+                  <p>Un sismo de gran magnitud deja más de 20.000 muertos y destruye gran parte de la infraestructura.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="haiti" aria-labelledby="d1970-haiti-t">
+              <h3 class="grupo-titulo" id="d1970-haiti-t"><img class="bandera" src="img/banderas/haiti.svg" width="36" height="27" alt="" loading="lazy"> Haití <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="haiti-1971-sucesion-de-jean-claude-duvalier">
+                  <p class="entrada-meta"><time datetime="1971-04-21">21 de abril de 1971</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Sucesión de Jean-Claude Duvalier</h4>
+                  <p>A la muerte de su padre, asume la presidencia vitalicia a los 19 años.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="honduras" aria-labelledby="d1970-honduras-t">
+              <h3 class="grupo-titulo" id="d1970-honduras-t"><img class="bandera" src="img/banderas/honduras.svg" width="36" height="27" alt="" loading="lazy"> Honduras <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="honduras-1974-huracan-fifi">
+                  <p class="entrada-meta"><time datetime="1974-09">septiembre de 1974</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Huracán Fifí</h4>
+                  <p>Deja miles de muertos y daños severos en la costa norte y en el sector bananero.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="mexico" aria-labelledby="d1970-mexico-t">
+              <h3 class="grupo-titulo" id="d1970-mexico-t"><img class="bandera" src="img/banderas/mexico.svg" width="36" height="27" alt="" loading="lazy"> México <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="mexico-1977-reforma-politica">
+                  <p class="entrada-meta"><time datetime="1977-12-06">6 de diciembre de 1977</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Reforma política</h4>
+                  <p>Abre el sistema electoral a nuevos partidos e introduce la representación proporcional.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="nicaragua" aria-labelledby="d1970-nicaragua-t">
+              <h3 class="grupo-titulo" id="d1970-nicaragua-t"><img class="bandera" src="img/banderas/nicaragua.svg" width="36" height="27" alt="" loading="lazy"> Nicaragua <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="nicaragua-1979-triunfo-de-la-revolucion-sandinista">
+                  <p class="entrada-meta"><time datetime="1979-07-19">19 de julio de 1979</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Triunfo de la Revolución Sandinista</h4>
+                  <p>El 19 de julio el FSLN derroca a Anastasio Somoza Debayle y termina con más de cuatro décadas de dinastía.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="panama" aria-labelledby="d1970-panama-t">
+              <h3 class="grupo-titulo" id="d1970-panama-t"><img class="bandera" src="img/banderas/panama.svg" width="36" height="27" alt="" loading="lazy"> Panamá <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="panama-1977-tratados-torrijos-carter">
+                  <p class="entrada-meta"><time datetime="1977-09-07">7 de septiembre de 1977</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Tratados Torrijos-Carter</h4>
+                  <p>Se firman los tratados que preparan el traspaso gradual del Canal de Panamá.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="paraguay" aria-labelledby="d1970-paraguay-t">
+              <h3 class="grupo-titulo" id="d1970-paraguay-t"><img class="bandera" src="img/banderas/paraguay.svg" width="36" height="27" alt="" loading="lazy"> Paraguay <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="paraguay-1973-tratado-de-itaipu">
+                  <p class="entrada-meta"><time datetime="1973-04-26">26 de abril de 1973</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Tratado de Itaipú</h4>
+                  <p>Paraguay y Brasil firman el tratado para construir la central hidroeléctrica binacional.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="peru" aria-labelledby="d1970-peru-t">
+              <h3 class="grupo-titulo" id="d1970-peru-t"><img class="bandera" src="img/banderas/peru.svg" width="36" height="27" alt="" loading="lazy"> Perú <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="peru-1979-constitucion-de-1979">
+                  <p class="entrada-meta"><time datetime="1979-07-12">12 de julio de 1979</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Constitución de 1979</h4>
+                  <p>Una Asamblea Constituyente aprueba una nueva Constitución que reconoce el voto de los analfabetos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="republica-dominicana" aria-labelledby="d1970-republica-dominicana-t">
+              <h3 class="grupo-titulo" id="d1970-republica-dominicana-t"><img class="bandera" src="img/banderas/republica-dominicana.svg" width="36" height="27" alt="" loading="lazy"> República Dominicana <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="republica-dominicana-1978-primera-alternancia-pacifica">
+                  <p class="entrada-meta"><time datetime="1978-05-16">16 de mayo de 1978</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Primera alternancia pacífica</h4>
+                  <p>Antonio Guzmán asume la presidencia tras derrotar a Joaquín Balaguer en las elecciones.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="uruguay" aria-labelledby="d1970-uruguay-t">
+              <h3 class="grupo-titulo" id="d1970-uruguay-t"><img class="bandera" src="img/banderas/uruguay.svg" width="36" height="27" alt="" loading="lazy"> Uruguay <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="uruguay-1973-golpe-de-estado">
+                  <p class="entrada-meta"><time datetime="1973-06-27">27 de junio de 1973</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Golpe de Estado</h4>
+                  <p>El 27 de junio el presidente Bordaberry disuelve el Parlamento con el respaldo militar.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="venezuela" aria-labelledby="d1970-venezuela-t">
+              <h3 class="grupo-titulo" id="d1970-venezuela-t"><img class="bandera" src="img/banderas/venezuela.svg" width="36" height="27" alt="" loading="lazy"> Venezuela <span>1970</span></h3>
+              <label class="grupo-cerrar" for="d1970-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="venezuela-1976-nacionalizacion-del-petroleo">
+                  <p class="entrada-meta"><time datetime="1976-01-01">1 de enero de 1976</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nacionalización del petróleo</h4>
+                  <p>El 1 de enero el Estado asume la industria petrolera y comienza a operar PDVSA.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </li>
+        <li class="decada" id="decada-1980">
+          <!-- Estado: un botón de opción por país. "ninguno" = nada elegido (entradas ocultas). -->
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-ninguno" value="" aria-label="Ocultar las entradas de 1980" checked>
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-argentina" value="argentina">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-bolivia" value="bolivia">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-brasil" value="brasil">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-chile" value="chile">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-colombia" value="colombia">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-costa-rica" value="costa-rica">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-cuba" value="cuba">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-ecuador" value="ecuador">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-el-salvador" value="el-salvador">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-guatemala" value="guatemala">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-haiti" value="haiti">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-honduras" value="honduras">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-mexico" value="mexico">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-nicaragua" value="nicaragua">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-panama" value="panama">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-paraguay" value="paraguay">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-peru" value="peru">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-republica-dominicana" value="republica-dominicana">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-uruguay" value="uruguay">
+          <input class="radio-oculto" type="radio" name="d1980" id="d1980-venezuela" value="venezuela">
+
+          <div class="decada-rueda">
+            <div class="decada-circulo">
+              <h2 class="decada-anio">1980</h2>
+            </div>
+            <label class="pais" for="d1980-argentina" data-p="argentina" style="--i:0">Argentina</label>
+            <label class="pais" for="d1980-bolivia" data-p="bolivia" style="--i:1">Bolivia</label>
+            <label class="pais" for="d1980-brasil" data-p="brasil" style="--i:2">Brasil</label>
+            <label class="pais" for="d1980-chile" data-p="chile" style="--i:3">Chile</label>
+            <label class="pais" for="d1980-colombia" data-p="colombia" style="--i:4">Colombia</label>
+            <label class="pais" for="d1980-costa-rica" data-p="costa-rica" style="--i:5">Costa Rica</label>
+            <label class="pais" for="d1980-cuba" data-p="cuba" style="--i:6">Cuba</label>
+            <label class="pais" for="d1980-ecuador" data-p="ecuador" style="--i:7">Ecuador</label>
+            <label class="pais" for="d1980-el-salvador" data-p="el-salvador" style="--i:8">El Salvador</label>
+            <label class="pais" for="d1980-guatemala" data-p="guatemala" style="--i:9">Guatemala</label>
+            <label class="pais" for="d1980-haiti" data-p="haiti" style="--i:10">Haití</label>
+            <label class="pais" for="d1980-honduras" data-p="honduras" style="--i:11">Honduras</label>
+            <label class="pais" for="d1980-mexico" data-p="mexico" style="--i:12">México</label>
+            <label class="pais" for="d1980-nicaragua" data-p="nicaragua" style="--i:13">Nicaragua</label>
+            <label class="pais" for="d1980-panama" data-p="panama" style="--i:14">Panamá</label>
+            <label class="pais" for="d1980-paraguay" data-p="paraguay" style="--i:15">Paraguay</label>
+            <label class="pais" for="d1980-peru" data-p="peru" style="--i:16">Perú</label>
+            <label class="pais" for="d1980-republica-dominicana" data-p="republica-dominicana" style="--i:17">República<br>Dominicana</label>
+            <label class="pais" for="d1980-uruguay" data-p="uruguay" style="--i:18">Uruguay</label>
+            <label class="pais" for="d1980-venezuela" data-p="venezuela" style="--i:19">Venezuela</label>
+          </div>
+
+          <div class="decada-panel">
+            <section class="grupo" data-p="argentina" aria-labelledby="d1980-argentina-t">
+              <h3 class="grupo-titulo" id="d1980-argentina-t"><img class="bandera" src="img/banderas/argentina.svg" width="36" height="27" alt="" loading="lazy"> Argentina <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="argentina-1985-juicio-a-las-juntas">
+                  <p class="entrada-meta"><time datetime="1985-04-22">22 de abril de 1985</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Juicio a las Juntas</h4>
+                  <p>Se juzga a los máximos jefes militares de la dictadura en un tribunal civil.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="bolivia" aria-labelledby="d1980-bolivia-t">
+              <h3 class="grupo-titulo" id="d1980-bolivia-t"><img class="bandera" src="img/banderas/bolivia.svg" width="36" height="27" alt="" loading="lazy"> Bolivia <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="bolivia-1985-decreto-supremo-21060">
+                  <p class="entrada-meta"><time datetime="1985-08-29">29 de agosto de 1985</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Decreto Supremo 21060</h4>
+                  <p>Un paquete de ajuste estructural estabiliza la economía y liberaliza precios y comercio.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="brasil" aria-labelledby="d1980-brasil-t">
+              <h3 class="grupo-titulo" id="d1980-brasil-t"><img class="bandera" src="img/banderas/brasil.svg" width="36" height="27" alt="" loading="lazy"> Brasil <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="brasil-1988-constitucion-de-1988">
+                  <p class="entrada-meta"><time datetime="1988-10-05">5 de octubre de 1988</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Constitución de 1988</h4>
+                  <p>La nueva Constitución consolida la democracia y amplía los derechos sociales.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="chile" aria-labelledby="d1980-chile-t">
+              <h3 class="grupo-titulo" id="d1980-chile-t"><img class="bandera" src="img/banderas/chile.svg" width="36" height="27" alt="" loading="lazy"> Chile <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="chile-1988-plebiscito-del-5-de-octubre">
+                  <p class="entrada-meta"><time datetime="1988-10-05">5 de octubre de 1988</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Plebiscito del 5 de octubre</h4>
+                  <p>Gana la opción No y se abre el camino a elecciones presidenciales libres.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="colombia" aria-labelledby="d1980-colombia-t">
+              <h3 class="grupo-titulo" id="d1980-colombia-t"><img class="bandera" src="img/banderas/colombia.svg" width="36" height="27" alt="" loading="lazy"> Colombia <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="colombia-1985-toma-del-palacio-de-justicia">
+                  <p class="entrada-meta"><time datetime="1985-11-06">6 de noviembre de 1985</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Toma del Palacio de Justicia</h4>
+                  <p>En noviembre, la toma del Palacio de Justicia en Bogotá termina con una operación militar.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="costa-rica" aria-labelledby="d1980-costa-rica-t">
+              <h3 class="grupo-titulo" id="d1980-costa-rica-t"><img class="bandera" src="img/banderas/costa-rica.svg" width="36" height="27" alt="" loading="lazy"> Costa Rica <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="costa-rica-1983-proclama-de-neutralidad-perpetua">
+                  <p class="entrada-meta"><time datetime="1983-11-17">17 de noviembre de 1983</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Proclama de neutralidad perpetua</h4>
+                  <p>El presidente Luis Alberto Monge proclama la neutralidad perpetua, activa y no armada del país.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="cuba" aria-labelledby="d1980-cuba-t">
+              <h3 class="grupo-titulo" id="d1980-cuba-t"><img class="bandera" src="img/banderas/cuba.svg" width="36" height="27" alt="" loading="lazy"> Cuba <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="cuba-1980-exodo-del-mariel">
+                  <p class="entrada-meta"><time datetime="1980-04">abril de 1980</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Éxodo del Mariel</h4>
+                  <p>Más de 100.000 cubanos salen hacia Estados Unidos por el puerto de Mariel entre abril y octubre.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="ecuador" aria-labelledby="d1980-ecuador-t">
+              <h3 class="grupo-titulo" id="d1980-ecuador-t"><img class="bandera" src="img/banderas/ecuador.svg" width="36" height="27" alt="" loading="lazy"> Ecuador <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="ecuador-1981-muerte-de-jaime-roldos">
+                  <p class="entrada-meta"><time datetime="1981-05-24">24 de mayo de 1981</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Muerte de Jaime Roldós</h4>
+                  <p>El presidente muere en un accidente aéreo en mayo, a menos de dos años de iniciado su mandato.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="el-salvador" aria-labelledby="d1980-el-salvador-t">
+              <h3 class="grupo-titulo" id="d1980-el-salvador-t"><img class="bandera" src="img/banderas/el-salvador.svg" width="36" height="27" alt="" loading="lazy"> El Salvador <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="el-salvador-1980-asesinato-de-monsenor-romero">
+                  <p class="entrada-meta"><time datetime="1980-03-24">24 de marzo de 1980</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Asesinato de Monseñor Romero</h4>
+                  <p>El arzobispo Óscar Romero es asesinado el 24 de marzo mientras oficiaba misa; el país entra en guerra civil.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="guatemala" aria-labelledby="d1980-guatemala-t">
+              <h3 class="grupo-titulo" id="d1980-guatemala-t"><img class="bandera" src="img/banderas/guatemala.svg" width="36" height="27" alt="" loading="lazy"> Guatemala <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="guatemala-1985-nueva-constitucion-y-retorno-civil">
+                  <p class="entrada-meta"><time datetime="1985-05-31">31 de mayo de 1985</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nueva Constitución y retorno civil</h4>
+                  <p>Se aprueba una nueva Constitución que abre el camino a un gobierno civil electo en 1986.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="haiti" aria-labelledby="d1980-haiti-t">
+              <h3 class="grupo-titulo" id="d1980-haiti-t"><img class="bandera" src="img/banderas/haiti.svg" width="36" height="27" alt="" loading="lazy"> Haití <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="haiti-1986-fin-de-la-dinastia-duvalier">
+                  <p class="entrada-meta"><time datetime="1986-02-07">7 de febrero de 1986</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Fin de la dinastía Duvalier</h4>
+                  <p>Jean-Claude Duvalier huye del país el 7 de febrero tras meses de protestas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="honduras" aria-labelledby="d1980-honduras-t">
+              <h3 class="grupo-titulo" id="d1980-honduras-t"><img class="bandera" src="img/banderas/honduras.svg" width="36" height="27" alt="" loading="lazy"> Honduras <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="honduras-1982-nueva-constitucion">
+                  <p class="entrada-meta"><time datetime="1982-01-11">11 de enero de 1982</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nueva Constitución</h4>
+                  <p>Entra en vigor la Constitución de 1982, que reinstala el gobierno civil electo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="mexico" aria-labelledby="d1980-mexico-t">
+              <h3 class="grupo-titulo" id="d1980-mexico-t"><img class="bandera" src="img/banderas/mexico.svg" width="36" height="27" alt="" loading="lazy"> México <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="mexico-1982-crisis-de-la-deuda-y-nacionalizacion-de-la-banca">
+                  <p class="entrada-meta"><time datetime="1982-09-01">1 de septiembre de 1982</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Crisis de la deuda y nacionalización de la banca</h4>
+                  <p>México declara que no puede pagar su deuda externa y el gobierno nacionaliza la banca privada.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="nicaragua" aria-labelledby="d1980-nicaragua-t">
+              <h3 class="grupo-titulo" id="d1980-nicaragua-t"><img class="bandera" src="img/banderas/nicaragua.svg" width="36" height="27" alt="" loading="lazy"> Nicaragua <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="nicaragua-1980-cruzada-nacional-de-alfabetizacion">
+                  <p class="entrada-meta"><time datetime="1980-03-23">23 de marzo de 1980</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Cruzada Nacional de Alfabetización</h4>
+                  <p>Miles de jóvenes brigadistas enseñan a leer y escribir en todo el país; el analfabetismo baja de forma marcada.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="panama" aria-labelledby="d1980-panama-t">
+              <h3 class="grupo-titulo" id="d1980-panama-t"><img class="bandera" src="img/banderas/panama.svg" width="36" height="27" alt="" loading="lazy"> Panamá <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="panama-1989-invasion-de-estados-unidos">
+                  <p class="entrada-meta"><time datetime="1989-12-20">20 de diciembre de 1989</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Invasión de Estados Unidos</h4>
+                  <p>En diciembre, tropas estadounidenses invaden el país y derrocan al general Manuel Noriega.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="paraguay" aria-labelledby="d1980-paraguay-t">
+              <h3 class="grupo-titulo" id="d1980-paraguay-t"><img class="bandera" src="img/banderas/paraguay.svg" width="36" height="27" alt="" loading="lazy"> Paraguay <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="paraguay-1989-caida-de-stroessner">
+                  <p class="entrada-meta"><time datetime="1989-02-03">3 de febrero de 1989</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Caída de Stroessner</h4>
+                  <p>Un golpe encabezado por Andrés Rodríguez termina con 35 años de dictadura el 3 de febrero.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="peru" aria-labelledby="d1980-peru-t">
+              <h3 class="grupo-titulo" id="d1980-peru-t"><img class="bandera" src="img/banderas/peru.svg" width="36" height="27" alt="" loading="lazy"> Perú <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="peru-1980-inicio-de-la-lucha-armada-de-sendero-luminoso">
+                  <p class="entrada-meta"><time datetime="1980-05-17">17 de mayo de 1980</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Inicio de la lucha armada de Sendero Luminoso</h4>
+                  <p>El 17 de mayo, un ataque en Chuschi inicia el conflicto armado interno.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="republica-dominicana" aria-labelledby="d1980-republica-dominicana-t">
+              <h3 class="grupo-titulo" id="d1980-republica-dominicana-t"><img class="bandera" src="img/banderas/republica-dominicana.svg" width="36" height="27" alt="" loading="lazy"> República Dominicana <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="republica-dominicana-1984-protestas-de-abril">
+                  <p class="entrada-meta"><time datetime="1984-04-23">23 de abril de 1984</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Protestas de abril</h4>
+                  <p>Las protestas contra las medidas de ajuste acordadas con el FMI dejan decenas de muertos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="uruguay" aria-labelledby="d1980-uruguay-t">
+              <h3 class="grupo-titulo" id="d1980-uruguay-t"><img class="bandera" src="img/banderas/uruguay.svg" width="36" height="27" alt="" loading="lazy"> Uruguay <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="uruguay-1980-plebiscito-constitucional">
+                  <p class="entrada-meta"><time datetime="1980-11-30">30 de noviembre de 1980</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Plebiscito constitucional</h4>
+                  <p>La ciudadanía rechaza el proyecto de reforma impulsado por el régimen militar.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="venezuela" aria-labelledby="d1980-venezuela-t">
+              <h3 class="grupo-titulo" id="d1980-venezuela-t"><img class="bandera" src="img/banderas/venezuela.svg" width="36" height="27" alt="" loading="lazy"> Venezuela <span>1980</span></h3>
+              <label class="grupo-cerrar" for="d1980-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="venezuela-1989-el-caracazo">
+                  <p class="entrada-meta"><time datetime="1989-02-27">27 de febrero de 1989</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">El Caracazo</h4>
+                  <p>Protestas y saqueos tras un paquete de medidas económicas dejan cientos de muertos entre febrero y marzo.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </li>
+        <li class="decada" id="decada-1990">
+          <!-- Estado: un botón de opción por país. "ninguno" = nada elegido (entradas ocultas). -->
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-ninguno" value="" aria-label="Ocultar las entradas de 1990" checked>
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-argentina" value="argentina">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-bolivia" value="bolivia">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-brasil" value="brasil">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-chile" value="chile">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-colombia" value="colombia">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-costa-rica" value="costa-rica">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-cuba" value="cuba">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-ecuador" value="ecuador">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-el-salvador" value="el-salvador">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-guatemala" value="guatemala">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-haiti" value="haiti">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-honduras" value="honduras">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-mexico" value="mexico">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-nicaragua" value="nicaragua">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-panama" value="panama">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-paraguay" value="paraguay">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-peru" value="peru">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-republica-dominicana" value="republica-dominicana">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-uruguay" value="uruguay">
+          <input class="radio-oculto" type="radio" name="d1990" id="d1990-venezuela" value="venezuela">
+
+          <div class="decada-rueda">
+            <div class="decada-circulo">
+              <h2 class="decada-anio">1990</h2>
+            </div>
+            <label class="pais" for="d1990-argentina" data-p="argentina" style="--i:0">Argentina</label>
+            <label class="pais" for="d1990-bolivia" data-p="bolivia" style="--i:1">Bolivia</label>
+            <label class="pais" for="d1990-brasil" data-p="brasil" style="--i:2">Brasil</label>
+            <label class="pais" for="d1990-chile" data-p="chile" style="--i:3">Chile</label>
+            <label class="pais" for="d1990-colombia" data-p="colombia" style="--i:4">Colombia</label>
+            <label class="pais" for="d1990-costa-rica" data-p="costa-rica" style="--i:5">Costa Rica</label>
+            <label class="pais" for="d1990-cuba" data-p="cuba" style="--i:6">Cuba</label>
+            <label class="pais" for="d1990-ecuador" data-p="ecuador" style="--i:7">Ecuador</label>
+            <label class="pais" for="d1990-el-salvador" data-p="el-salvador" style="--i:8">El Salvador</label>
+            <label class="pais" for="d1990-guatemala" data-p="guatemala" style="--i:9">Guatemala</label>
+            <label class="pais" for="d1990-haiti" data-p="haiti" style="--i:10">Haití</label>
+            <label class="pais" for="d1990-honduras" data-p="honduras" style="--i:11">Honduras</label>
+            <label class="pais" for="d1990-mexico" data-p="mexico" style="--i:12">México</label>
+            <label class="pais" for="d1990-nicaragua" data-p="nicaragua" style="--i:13">Nicaragua</label>
+            <label class="pais" for="d1990-panama" data-p="panama" style="--i:14">Panamá</label>
+            <label class="pais" for="d1990-paraguay" data-p="paraguay" style="--i:15">Paraguay</label>
+            <label class="pais" for="d1990-peru" data-p="peru" style="--i:16">Perú</label>
+            <label class="pais" for="d1990-republica-dominicana" data-p="republica-dominicana" style="--i:17">República<br>Dominicana</label>
+            <label class="pais" for="d1990-uruguay" data-p="uruguay" style="--i:18">Uruguay</label>
+            <label class="pais" for="d1990-venezuela" data-p="venezuela" style="--i:19">Venezuela</label>
+          </div>
+
+          <div class="decada-panel">
+            <section class="grupo" data-p="argentina" aria-labelledby="d1990-argentina-t">
+              <h3 class="grupo-titulo" id="d1990-argentina-t"><img class="bandera" src="img/banderas/argentina.svg" width="36" height="27" alt="" loading="lazy"> Argentina <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="argentina-1991-plan-de-convertibilidad">
+                  <p class="entrada-meta"><time datetime="1991-04-01">1 de abril de 1991</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Plan de Convertibilidad</h4>
+                  <p>Fija por ley la paridad entre el peso y el dólar para frenar la inflación.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="bolivia" aria-labelledby="d1990-bolivia-t">
+              <h3 class="grupo-titulo" id="d1990-bolivia-t"><img class="bandera" src="img/banderas/bolivia.svg" width="36" height="27" alt="" loading="lazy"> Bolivia <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="bolivia-1994-ley-de-participacion-popular">
+                  <p class="entrada-meta"><time datetime="1994-04-20">20 de abril de 1994</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley de Participación Popular</h4>
+                  <p>Descentraliza recursos hacia los municipios e incorpora a las comunidades indígenas y campesinas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="brasil" aria-labelledby="d1990-brasil-t">
+              <h3 class="grupo-titulo" id="d1990-brasil-t"><img class="bandera" src="img/banderas/brasil.svg" width="36" height="27" alt="" loading="lazy"> Brasil <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="brasil-1994-plan-real">
+                  <p class="entrada-meta"><time datetime="1994-07-01">1 de julio de 1994</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Plan Real</h4>
+                  <p>Un plan de estabilización crea una nueva moneda, el real, y reduce la inflación.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="chile" aria-labelledby="d1990-chile-t">
+              <h3 class="grupo-titulo" id="d1990-chile-t"><img class="bandera" src="img/banderas/chile.svg" width="36" height="27" alt="" loading="lazy"> Chile <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="chile-1990-retorno-a-la-democracia">
+                  <p class="entrada-meta"><time datetime="1990-03-11">11 de marzo de 1990</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Retorno a la democracia</h4>
+                  <p>Patricio Aylwin asume la presidencia el 11 de marzo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="colombia" aria-labelledby="d1990-colombia-t">
+              <h3 class="grupo-titulo" id="d1990-colombia-t"><img class="bandera" src="img/banderas/colombia.svg" width="36" height="27" alt="" loading="lazy"> Colombia <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="colombia-1991-nueva-constitucion">
+                  <p class="entrada-meta"><time datetime="1991-07-04">4 de julio de 1991</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nueva Constitución</h4>
+                  <p>Una Asamblea Nacional Constituyente aprueba la Constitución vigente.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="costa-rica" aria-labelledby="d1990-costa-rica-t">
+              <h3 class="grupo-titulo" id="d1990-costa-rica-t"><img class="bandera" src="img/banderas/costa-rica.svg" width="36" height="27" alt="" loading="lazy"> Costa Rica <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="costa-rica-1996-autoridad-reguladora-de-los-servicios-publicos">
+                  <p class="entrada-meta"><time datetime="1996-08-09">9 de agosto de 1996</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Autoridad Reguladora de los Servicios Públicos</h4>
+                  <p>Se crea la ARESEP, que regula las tarifas de los servicios públicos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="cuba" aria-labelledby="d1990-cuba-t">
+              <h3 class="grupo-titulo" id="d1990-cuba-t"><img class="bandera" src="img/banderas/cuba.svg" width="36" height="27" alt="" loading="lazy"> Cuba <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="cuba-1990-periodo-especial">
+                  <p class="entrada-meta"><time datetime="1990-09">septiembre de 1990</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Período Especial</h4>
+                  <p>Tras la caída de la URSS, el país entra en una profunda crisis económica con fuertes restricciones.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="ecuador" aria-labelledby="d1990-ecuador-t">
+              <h3 class="grupo-titulo" id="d1990-ecuador-t"><img class="bandera" src="img/banderas/ecuador.svg" width="36" height="27" alt="" loading="lazy"> Ecuador <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="ecuador-1999-crisis-bancaria-y-feriado">
+                  <p class="entrada-meta"><time datetime="1999-03-08">8 de marzo de 1999</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Crisis bancaria y feriado</h4>
+                  <p>El gobierno congela los depósitos en marzo en medio de una de las peores crisis económicas del país.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="el-salvador" aria-labelledby="d1990-el-salvador-t">
+              <h3 class="grupo-titulo" id="d1990-el-salvador-t"><img class="bandera" src="img/banderas/el-salvador.svg" width="36" height="27" alt="" loading="lazy"> El Salvador <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="el-salvador-1992-acuerdos-de-paz-de-chapultepec">
+                  <p class="entrada-meta"><time datetime="1992-01-16">16 de enero de 1992</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Acuerdos de Paz de Chapultepec</h4>
+                  <p>El gobierno y el FMLN firman la paz en México, lo que pone fin a doce años de guerra civil.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="guatemala" aria-labelledby="d1990-guatemala-t">
+              <h3 class="grupo-titulo" id="d1990-guatemala-t"><img class="bandera" src="img/banderas/guatemala.svg" width="36" height="27" alt="" loading="lazy"> Guatemala <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="guatemala-1996-firma-de-los-acuerdos-de-paz">
+                  <p class="entrada-meta"><time datetime="1996-12-29">29 de diciembre de 1996</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Firma de los Acuerdos de Paz</h4>
+                  <p>El gobierno y la URNG firman la paz firme y duradera, que pone fin a 36 años de conflicto armado.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="haiti" aria-labelledby="d1990-haiti-t">
+              <h3 class="grupo-titulo" id="d1990-haiti-t"><img class="bandera" src="img/banderas/haiti.svg" width="36" height="27" alt="" loading="lazy"> Haití <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="haiti-1990-eleccion-de-jean-bertrand-aristide">
+                  <p class="entrada-meta"><time datetime="1990-12-16">16 de diciembre de 1990</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elección de Jean-Bertrand Aristide</h4>
+                  <p>Gana en diciembre las primeras elecciones libres tras la dictadura; un golpe lo derroca en 1991.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="honduras" aria-labelledby="d1990-honduras-t">
+              <h3 class="grupo-titulo" id="d1990-honduras-t"><img class="bandera" src="img/banderas/honduras.svg" width="36" height="27" alt="" loading="lazy"> Honduras <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="honduras-1998-huracan-mitch">
+                  <p class="entrada-meta"><time datetime="1998-10">octubre de 1998</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Huracán Mitch</h4>
+                  <p>Provoca más de 5.000 muertos y destruye puentes, caminos y cultivos en todo el país.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="mexico" aria-labelledby="d1990-mexico-t">
+              <h3 class="grupo-titulo" id="d1990-mexico-t"><img class="bandera" src="img/banderas/mexico.svg" width="36" height="27" alt="" loading="lazy"> México <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="mexico-1994-entrada-en-vigor-del-tlcan">
+                  <p class="entrada-meta"><time datetime="1994-01-01">1 de enero de 1994</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Entrada en vigor del TLCAN</h4>
+                  <p>El tratado con Estados Unidos y Canadá comienza el 1 de enero, el mismo día del levantamiento zapatista en Chiapas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="nicaragua" aria-labelledby="d1990-nicaragua-t">
+              <h3 class="grupo-titulo" id="d1990-nicaragua-t"><img class="bandera" src="img/banderas/nicaragua.svg" width="36" height="27" alt="" loading="lazy"> Nicaragua <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="nicaragua-1990-elecciones-de-1990">
+                  <p class="entrada-meta"><time datetime="1990-02-25">25 de febrero de 1990</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elecciones de 1990</h4>
+                  <p>Violeta Chamorro derrota a Daniel Ortega en las urnas y se inicia el traspaso pacífico del poder.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="panama" aria-labelledby="d1990-panama-t">
+              <h3 class="grupo-titulo" id="d1990-panama-t"><img class="bandera" src="img/banderas/panama.svg" width="36" height="27" alt="" loading="lazy"> Panamá <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="panama-1999-traspaso-del-canal">
+                  <p class="entrada-meta"><time datetime="1999-12-31">31 de diciembre de 1999</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Traspaso del Canal</h4>
+                  <p>El 31 de diciembre Panamá asume el control total del Canal.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="paraguay" aria-labelledby="d1990-paraguay-t">
+              <h3 class="grupo-titulo" id="d1990-paraguay-t"><img class="bandera" src="img/banderas/paraguay.svg" width="36" height="27" alt="" loading="lazy"> Paraguay <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="paraguay-1992-nueva-constitucion">
+                  <p class="entrada-meta"><time datetime="1992-06-20">20 de junio de 1992</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nueva Constitución</h4>
+                  <p>Se aprueba una nueva Constitución que reconoce derechos y establece la no reelección.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="peru" aria-labelledby="d1990-peru-t">
+              <h3 class="grupo-titulo" id="d1990-peru-t"><img class="bandera" src="img/banderas/peru.svg" width="36" height="27" alt="" loading="lazy"> Perú <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="peru-1992-autogolpe-de-alberto-fujimori">
+                  <p class="entrada-meta"><time datetime="1992-04-05">5 de abril de 1992</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Autogolpe de Alberto Fujimori</h4>
+                  <p>El 5 de abril disuelve el Congreso e interviene el Poder Judicial.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="republica-dominicana" aria-labelledby="d1990-republica-dominicana-t">
+              <h3 class="grupo-titulo" id="d1990-republica-dominicana-t"><img class="bandera" src="img/banderas/republica-dominicana.svg" width="36" height="27" alt="" loading="lazy"> República Dominicana <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="republica-dominicana-1994-elecciones-y-pacto-por-la-democracia">
+                  <p class="entrada-meta"><time datetime="1994-05-16">16 de mayo de 1994</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elecciones y Pacto por la Democracia</h4>
+                  <p>Tras elecciones cuestionadas, un acuerdo político acorta el mandato de Balaguer y limita la reelección inmediata.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="uruguay" aria-labelledby="d1990-uruguay-t">
+              <h3 class="grupo-titulo" id="d1990-uruguay-t"><img class="bandera" src="img/banderas/uruguay.svg" width="36" height="27" alt="" loading="lazy"> Uruguay <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="uruguay-1991-tratado-de-asuncion">
+                  <p class="entrada-meta"><time datetime="1991-03-26">26 de marzo de 1991</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Tratado de Asunción</h4>
+                  <p>Uruguay, junto con Argentina, Brasil y Paraguay, firma el tratado que crea el Mercosur.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="venezuela" aria-labelledby="d1990-venezuela-t">
+              <h3 class="grupo-titulo" id="d1990-venezuela-t"><img class="bandera" src="img/banderas/venezuela.svg" width="36" height="27" alt="" loading="lazy"> Venezuela <span>1990</span></h3>
+              <label class="grupo-cerrar" for="d1990-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="venezuela-1998-eleccion-de-hugo-chavez">
+                  <p class="entrada-meta"><time datetime="1998-12-06">6 de diciembre de 1998</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elección de Hugo Chávez</h4>
+                  <p>Gana las elecciones presidenciales de diciembre y asume en febrero de 1999.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </li>
+        <li class="decada" id="decada-2000">
+          <!-- Estado: un botón de opción por país. "ninguno" = nada elegido (entradas ocultas). -->
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-ninguno" value="" aria-label="Ocultar las entradas de 2000" checked>
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-argentina" value="argentina">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-bolivia" value="bolivia">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-brasil" value="brasil">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-chile" value="chile">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-colombia" value="colombia">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-costa-rica" value="costa-rica">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-cuba" value="cuba">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-ecuador" value="ecuador">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-el-salvador" value="el-salvador">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-guatemala" value="guatemala">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-haiti" value="haiti">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-honduras" value="honduras">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-mexico" value="mexico">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-nicaragua" value="nicaragua">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-panama" value="panama">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-paraguay" value="paraguay">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-peru" value="peru">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-republica-dominicana" value="republica-dominicana">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-uruguay" value="uruguay">
+          <input class="radio-oculto" type="radio" name="d2000" id="d2000-venezuela" value="venezuela">
+
+          <div class="decada-rueda">
+            <div class="decada-circulo">
+              <h2 class="decada-anio">2000</h2>
+            </div>
+            <label class="pais" for="d2000-argentina" data-p="argentina" style="--i:0">Argentina</label>
+            <label class="pais" for="d2000-bolivia" data-p="bolivia" style="--i:1">Bolivia</label>
+            <label class="pais" for="d2000-brasil" data-p="brasil" style="--i:2">Brasil</label>
+            <label class="pais" for="d2000-chile" data-p="chile" style="--i:3">Chile</label>
+            <label class="pais" for="d2000-colombia" data-p="colombia" style="--i:4">Colombia</label>
+            <label class="pais" for="d2000-costa-rica" data-p="costa-rica" style="--i:5">Costa Rica</label>
+            <label class="pais" for="d2000-cuba" data-p="cuba" style="--i:6">Cuba</label>
+            <label class="pais" for="d2000-ecuador" data-p="ecuador" style="--i:7">Ecuador</label>
+            <label class="pais" for="d2000-el-salvador" data-p="el-salvador" style="--i:8">El Salvador</label>
+            <label class="pais" for="d2000-guatemala" data-p="guatemala" style="--i:9">Guatemala</label>
+            <label class="pais" for="d2000-haiti" data-p="haiti" style="--i:10">Haití</label>
+            <label class="pais" for="d2000-honduras" data-p="honduras" style="--i:11">Honduras</label>
+            <label class="pais" for="d2000-mexico" data-p="mexico" style="--i:12">México</label>
+            <label class="pais" for="d2000-nicaragua" data-p="nicaragua" style="--i:13">Nicaragua</label>
+            <label class="pais" for="d2000-panama" data-p="panama" style="--i:14">Panamá</label>
+            <label class="pais" for="d2000-paraguay" data-p="paraguay" style="--i:15">Paraguay</label>
+            <label class="pais" for="d2000-peru" data-p="peru" style="--i:16">Perú</label>
+            <label class="pais" for="d2000-republica-dominicana" data-p="republica-dominicana" style="--i:17">República<br>Dominicana</label>
+            <label class="pais" for="d2000-uruguay" data-p="uruguay" style="--i:18">Uruguay</label>
+            <label class="pais" for="d2000-venezuela" data-p="venezuela" style="--i:19">Venezuela</label>
+          </div>
+
+          <div class="decada-panel">
+            <section class="grupo" data-p="argentina" aria-labelledby="d2000-argentina-t">
+              <h3 class="grupo-titulo" id="d2000-argentina-t"><img class="bandera" src="img/banderas/argentina.svg" width="36" height="27" alt="" loading="lazy"> Argentina <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="argentina-2001-crisis-de-diciembre">
+                  <p class="entrada-meta"><time datetime="2001-12-19">19 de diciembre de 2001</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Crisis de diciembre</h4>
+                  <p>Las protestas y la crisis económica y política terminan con la renuncia del presidente Fernando de la Rúa.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="bolivia" aria-labelledby="d2000-bolivia-t">
+              <h3 class="grupo-titulo" id="d2000-bolivia-t"><img class="bandera" src="img/banderas/bolivia.svg" width="36" height="27" alt="" loading="lazy"> Bolivia <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="bolivia-2006-nacionalizacion-de-los-hidrocarburos">
+                  <p class="entrada-meta"><time datetime="2006-05-01">1 de mayo de 2006</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nacionalización de los hidrocarburos</h4>
+                  <p>El 1 de mayo el gobierno de Evo Morales decreta la nacionalización del gas y el petróleo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="brasil" aria-labelledby="d2000-brasil-t">
+              <h3 class="grupo-titulo" id="d2000-brasil-t"><img class="bandera" src="img/banderas/brasil.svg" width="36" height="27" alt="" loading="lazy"> Brasil <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="brasil-2003-bolsa-familia">
+                  <p class="entrada-meta"><time datetime="2003-10-20">20 de octubre de 2003</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Bolsa Família</h4>
+                  <p>El gobierno de Lula unifica varios programas en una transferencia de renta condicionada.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="chile" aria-labelledby="d2000-chile-t">
+              <h3 class="grupo-titulo" id="d2000-chile-t"><img class="bandera" src="img/banderas/chile.svg" width="36" height="27" alt="" loading="lazy"> Chile <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="chile-2006-revolucion-pinguina">
+                  <p class="entrada-meta"><time datetime="2006-05">mayo de 2006</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Revolución Pingüina</h4>
+                  <p>Estudiantes secundarios movilizan al país para exigir cambios en la educación.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="colombia" aria-labelledby="d2000-colombia-t">
+              <h3 class="grupo-titulo" id="d2000-colombia-t"><img class="bandera" src="img/banderas/colombia.svg" width="36" height="27" alt="" loading="lazy"> Colombia <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="colombia-2000-plan-colombia">
+                  <p class="entrada-meta"><time datetime="2000-07-13">13 de julio de 2000</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Plan Colombia</h4>
+                  <p>Colombia y Estados Unidos acuerdan un programa de cooperación contra el narcotráfico y el conflicto armado.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="costa-rica" aria-labelledby="d2000-costa-rica-t">
+              <h3 class="grupo-titulo" id="d2000-costa-rica-t"><img class="bandera" src="img/banderas/costa-rica.svg" width="36" height="27" alt="" loading="lazy"> Costa Rica <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="costa-rica-2007-referendum-sobre-el-cafta-dr">
+                  <p class="entrada-meta"><time datetime="2007-10-07">7 de octubre de 2007</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Referéndum sobre el CAFTA-DR</h4>
+                  <p>En octubre, el voto por el sí gana por escaso margen y el país adopta el tratado con Estados Unidos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="cuba" aria-labelledby="d2000-cuba-t">
+              <h3 class="grupo-titulo" id="d2000-cuba-t"><img class="bandera" src="img/banderas/cuba.svg" width="36" height="27" alt="" loading="lazy"> Cuba <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="cuba-2008-raul-castro-asume-la-presidencia">
+                  <p class="entrada-meta"><time datetime="2008-02-24">24 de febrero de 2008</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Raúl Castro asume la presidencia</h4>
+                  <p>La Asamblea Nacional elige a Raúl Castro, quien estaba a cargo de forma interina desde 2006.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="ecuador" aria-labelledby="d2000-ecuador-t">
+              <h3 class="grupo-titulo" id="d2000-ecuador-t"><img class="bandera" src="img/banderas/ecuador.svg" width="36" height="27" alt="" loading="lazy"> Ecuador <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="ecuador-2000-dolarizacion">
+                  <p class="entrada-meta"><time datetime="2000-01-09">9 de enero de 2000</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Dolarización</h4>
+                  <p>Ecuador adopta el dólar estadounidense como moneda oficial.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="el-salvador" aria-labelledby="d2000-el-salvador-t">
+              <h3 class="grupo-titulo" id="d2000-el-salvador-t"><img class="bandera" src="img/banderas/el-salvador.svg" width="36" height="27" alt="" loading="lazy"> El Salvador <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="el-salvador-2001-ley-de-integracion-monetaria">
+                  <p class="entrada-meta"><time datetime="2001-01-01">1 de enero de 2001</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley de Integración Monetaria</h4>
+                  <p>El dólar estadounidense pasa a circular como moneda de curso legal junto al colón.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="guatemala" aria-labelledby="d2000-guatemala-t">
+              <h3 class="grupo-titulo" id="d2000-guatemala-t"><img class="bandera" src="img/banderas/guatemala.svg" width="36" height="27" alt="" loading="lazy"> Guatemala <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="guatemala-2006-acuerdo-para-crear-la-cicig">
+                  <p class="entrada-meta"><time datetime="2006-12-12">12 de diciembre de 2006</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Acuerdo para crear la CICIG</h4>
+                  <p>Guatemala y la ONU firman el acuerdo para investigar estructuras criminales; la comisión opera desde 2007.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="haiti" aria-labelledby="d2000-haiti-t">
+              <h3 class="grupo-titulo" id="d2000-haiti-t"><img class="bandera" src="img/banderas/haiti.svg" width="36" height="27" alt="" loading="lazy"> Haití <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="haiti-2004-salida-de-aristide-y-mision-de-la-onu">
+                  <p class="entrada-meta"><time datetime="2004-02-29">29 de febrero de 2004</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Salida de Aristide y misión de la ONU</h4>
+                  <p>Aristide deja el país en febrero y la ONU despliega la misión MINUSTAH.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="honduras" aria-labelledby="d2000-honduras-t">
+              <h3 class="grupo-titulo" id="d2000-honduras-t"><img class="bandera" src="img/banderas/honduras.svg" width="36" height="27" alt="" loading="lazy"> Honduras <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="honduras-2009-golpe-de-estado-contra-manuel-zelaya">
+                  <p class="entrada-meta"><time datetime="2009-06-28">28 de junio de 2009</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Golpe de Estado contra Manuel Zelaya</h4>
+                  <p>El presidente es destituido y expulsado del país el 28 de junio, lo que abre una crisis política regional.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="mexico" aria-labelledby="d2000-mexico-t">
+              <h3 class="grupo-titulo" id="d2000-mexico-t"><img class="bandera" src="img/banderas/mexico.svg" width="36" height="27" alt="" loading="lazy"> México <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="mexico-2000-alternancia-presidencial">
+                  <p class="entrada-meta"><time datetime="2000-07-02">2 de julio de 2000</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Alternancia presidencial</h4>
+                  <p>Vicente Fox gana la presidencia y termina con 71 años de gobiernos del PRI.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="nicaragua" aria-labelledby="d2000-nicaragua-t">
+              <h3 class="grupo-titulo" id="d2000-nicaragua-t"><img class="bandera" src="img/banderas/nicaragua.svg" width="36" height="27" alt="" loading="lazy"> Nicaragua <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="nicaragua-2007-regreso-de-daniel-ortega">
+                  <p class="entrada-meta"><time datetime="2007-01-10">10 de enero de 2007</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Regreso de Daniel Ortega</h4>
+                  <p>Ortega vuelve a la presidencia tras ganar las elecciones de 2006.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="panama" aria-labelledby="d2000-panama-t">
+              <h3 class="grupo-titulo" id="d2000-panama-t"><img class="bandera" src="img/banderas/panama.svg" width="36" height="27" alt="" loading="lazy"> Panamá <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="panama-2006-referendum-de-ampliacion-del-canal">
+                  <p class="entrada-meta"><time datetime="2006-10-22">22 de octubre de 2006</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Referéndum de ampliación del Canal</h4>
+                  <p>Los votantes aprueban en octubre el proyecto del tercer juego de esclusas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="paraguay" aria-labelledby="d2000-paraguay-t">
+              <h3 class="grupo-titulo" id="d2000-paraguay-t"><img class="bandera" src="img/banderas/paraguay.svg" width="36" height="27" alt="" loading="lazy"> Paraguay <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="paraguay-2008-eleccion-de-fernando-lugo">
+                  <p class="entrada-meta"><time datetime="2008-04-20">20 de abril de 2008</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elección de Fernando Lugo</h4>
+                  <p>Gana en abril y termina con más de seis décadas de gobiernos del Partido Colorado.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="peru" aria-labelledby="d2000-peru-t">
+              <h3 class="grupo-titulo" id="d2000-peru-t"><img class="bandera" src="img/banderas/peru.svg" width="36" height="27" alt="" loading="lazy"> Perú <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="peru-2003-informe-de-la-comision-de-la-verdad">
+                  <p class="entrada-meta"><time datetime="2003-08-28">28 de agosto de 2003</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Informe de la Comisión de la Verdad</h4>
+                  <p>La CVR presenta su informe sobre las víctimas del conflicto armado interno.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="republica-dominicana" aria-labelledby="d2000-republica-dominicana-t">
+              <h3 class="grupo-titulo" id="d2000-republica-dominicana-t"><img class="bandera" src="img/banderas/republica-dominicana.svg" width="36" height="27" alt="" loading="lazy"> República Dominicana <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="republica-dominicana-2004-adhesion-al-cafta-dr">
+                  <p class="entrada-meta"><time datetime="2004-08-05">5 de agosto de 2004</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Adhesión al CAFTA-DR</h4>
+                  <p>República Dominicana se suma al tratado de libre comercio con Estados Unidos y Centroamérica.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="uruguay" aria-labelledby="d2000-uruguay-t">
+              <h3 class="grupo-titulo" id="d2000-uruguay-t"><img class="bandera" src="img/banderas/uruguay.svg" width="36" height="27" alt="" loading="lazy"> Uruguay <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="uruguay-2005-primer-gobierno-del-frente-amplio">
+                  <p class="entrada-meta"><time datetime="2005-03-01">1 de marzo de 2005</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Primer gobierno del Frente Amplio</h4>
+                  <p>Tabaré Vázquez asume el 1 de marzo y termina con más de un siglo de gobiernos de blancos y colorados.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="venezuela" aria-labelledby="d2000-venezuela-t">
+              <h3 class="grupo-titulo" id="d2000-venezuela-t"><img class="bandera" src="img/banderas/venezuela.svg" width="36" height="27" alt="" loading="lazy"> Venezuela <span>2000</span></h3>
+              <label class="grupo-cerrar" for="d2000-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="venezuela-2003-control-de-cambios">
+                  <p class="entrada-meta"><time datetime="2003-02-05">5 de febrero de 2003</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Control de cambios</h4>
+                  <p>El gobierno establece el control de cambios y crea CADIVI para administrar las divisas.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </li>
+        <li class="decada" id="decada-2010">
+          <!-- Estado: un botón de opción por país. "ninguno" = nada elegido (entradas ocultas). -->
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-ninguno" value="" aria-label="Ocultar las entradas de 2010" checked>
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-argentina" value="argentina">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-bolivia" value="bolivia">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-brasil" value="brasil">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-chile" value="chile">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-colombia" value="colombia">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-costa-rica" value="costa-rica">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-cuba" value="cuba">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-ecuador" value="ecuador">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-el-salvador" value="el-salvador">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-guatemala" value="guatemala">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-haiti" value="haiti">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-honduras" value="honduras">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-mexico" value="mexico">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-nicaragua" value="nicaragua">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-panama" value="panama">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-paraguay" value="paraguay">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-peru" value="peru">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-republica-dominicana" value="republica-dominicana">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-uruguay" value="uruguay">
+          <input class="radio-oculto" type="radio" name="d2010" id="d2010-venezuela" value="venezuela">
+
+          <div class="decada-rueda">
+            <div class="decada-circulo">
+              <h2 class="decada-anio">2010</h2>
+            </div>
+            <label class="pais" for="d2010-argentina" data-p="argentina" style="--i:0">Argentina</label>
+            <label class="pais" for="d2010-bolivia" data-p="bolivia" style="--i:1">Bolivia</label>
+            <label class="pais" for="d2010-brasil" data-p="brasil" style="--i:2">Brasil</label>
+            <label class="pais" for="d2010-chile" data-p="chile" style="--i:3">Chile</label>
+            <label class="pais" for="d2010-colombia" data-p="colombia" style="--i:4">Colombia</label>
+            <label class="pais" for="d2010-costa-rica" data-p="costa-rica" style="--i:5">Costa Rica</label>
+            <label class="pais" for="d2010-cuba" data-p="cuba" style="--i:6">Cuba</label>
+            <label class="pais" for="d2010-ecuador" data-p="ecuador" style="--i:7">Ecuador</label>
+            <label class="pais" for="d2010-el-salvador" data-p="el-salvador" style="--i:8">El Salvador</label>
+            <label class="pais" for="d2010-guatemala" data-p="guatemala" style="--i:9">Guatemala</label>
+            <label class="pais" for="d2010-haiti" data-p="haiti" style="--i:10">Haití</label>
+            <label class="pais" for="d2010-honduras" data-p="honduras" style="--i:11">Honduras</label>
+            <label class="pais" for="d2010-mexico" data-p="mexico" style="--i:12">México</label>
+            <label class="pais" for="d2010-nicaragua" data-p="nicaragua" style="--i:13">Nicaragua</label>
+            <label class="pais" for="d2010-panama" data-p="panama" style="--i:14">Panamá</label>
+            <label class="pais" for="d2010-paraguay" data-p="paraguay" style="--i:15">Paraguay</label>
+            <label class="pais" for="d2010-peru" data-p="peru" style="--i:16">Perú</label>
+            <label class="pais" for="d2010-republica-dominicana" data-p="republica-dominicana" style="--i:17">República<br>Dominicana</label>
+            <label class="pais" for="d2010-uruguay" data-p="uruguay" style="--i:18">Uruguay</label>
+            <label class="pais" for="d2010-venezuela" data-p="venezuela" style="--i:19">Venezuela</label>
+          </div>
+
+          <div class="decada-panel">
+            <section class="grupo" data-p="argentina" aria-labelledby="d2010-argentina-t">
+              <h3 class="grupo-titulo" id="d2010-argentina-t"><img class="bandera" src="img/banderas/argentina.svg" width="36" height="27" alt="" loading="lazy"> Argentina <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="argentina-2010-ley-de-matrimonio-igualitario">
+                  <p class="entrada-meta"><time datetime="2010-07-15">15 de julio de 2010</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley de Matrimonio Igualitario</h4>
+                  <p>Argentina es el primer país de América Latina en permitir el matrimonio entre personas del mismo sexo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="bolivia" aria-labelledby="d2010-bolivia-t">
+              <h3 class="grupo-titulo" id="d2010-bolivia-t"><img class="bandera" src="img/banderas/bolivia.svg" width="36" height="27" alt="" loading="lazy"> Bolivia <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="bolivia-2019-crisis-politica-tras-las-elecciones">
+                  <p class="entrada-meta"><time datetime="2019-10-20">20 de octubre de 2019</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Crisis política tras las elecciones</h4>
+                  <p>Las denuncias de fraude y las protestas llevan a la renuncia de Evo Morales en noviembre.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="brasil" aria-labelledby="d2010-brasil-t">
+              <h3 class="grupo-titulo" id="d2010-brasil-t"><img class="bandera" src="img/banderas/brasil.svg" width="36" height="27" alt="" loading="lazy"> Brasil <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="brasil-2012-ley-de-cuotas">
+                  <p class="entrada-meta"><time datetime="2012-08-29">29 de agosto de 2012</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley de Cuotas</h4>
+                  <p>Reserva plazas en las universidades federales para estudiantes de escuelas públicas y por criterios raciales.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="chile" aria-labelledby="d2010-chile-t">
+              <h3 class="grupo-titulo" id="d2010-chile-t"><img class="bandera" src="img/banderas/chile.svg" width="36" height="27" alt="" loading="lazy"> Chile <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="chile-2019-estallido-social">
+                  <p class="entrada-meta"><time datetime="2019-10-18">18 de octubre de 2019</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Estallido social</h4>
+                  <p>Desde el 18 de octubre, protestas masivas en todo el país reclaman cambios sociales.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="colombia" aria-labelledby="d2010-colombia-t">
+              <h3 class="grupo-titulo" id="d2010-colombia-t"><img class="bandera" src="img/banderas/colombia.svg" width="36" height="27" alt="" loading="lazy"> Colombia <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="colombia-2016-acuerdo-de-paz-con-las-farc-ep">
+                  <p class="entrada-meta"><time datetime="2016-11-24">24 de noviembre de 2016</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Acuerdo de Paz con las FARC-EP</h4>
+                  <p>El 24 de noviembre se firma el acuerdo final, tras el rechazo del plebiscito del 2 de octubre.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="costa-rica" aria-labelledby="d2010-costa-rica-t">
+              <h3 class="grupo-titulo" id="d2010-costa-rica-t"><img class="bandera" src="img/banderas/costa-rica.svg" width="36" height="27" alt="" loading="lazy"> Costa Rica <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="costa-rica-2010-primera-presidenta-de-costa-rica">
+                  <p class="entrada-meta"><time datetime="2010-05-08">8 de mayo de 2010</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Primera presidenta de Costa Rica</h4>
+                  <p>Laura Chinchilla gana las elecciones de febrero y asume en mayo.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="cuba" aria-labelledby="d2010-cuba-t">
+              <h3 class="grupo-titulo" id="d2010-cuba-t"><img class="bandera" src="img/banderas/cuba.svg" width="36" height="27" alt="" loading="lazy"> Cuba <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="cuba-2014-anuncio-del-restablecimiento-de-relaciones-con-ee-uu">
+                  <p class="entrada-meta"><time datetime="2014-12-17">17 de diciembre de 2014</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Anuncio del restablecimiento de relaciones con EE.UU.</h4>
+                  <p>Cuba y Estados Unidos anuncian el 17 de diciembre el inicio de la normalización diplomática.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="ecuador" aria-labelledby="d2010-ecuador-t">
+              <h3 class="grupo-titulo" id="d2010-ecuador-t"><img class="bandera" src="img/banderas/ecuador.svg" width="36" height="27" alt="" loading="lazy"> Ecuador <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="ecuador-2016-terremoto-de-abril">
+                  <p class="entrada-meta"><time datetime="2016-04-16">16 de abril de 2016</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Terremoto de abril</h4>
+                  <p>Un sismo en la costa de Manabí y Esmeraldas deja cientos de muertos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="el-salvador" aria-labelledby="d2010-el-salvador-t">
+              <h3 class="grupo-titulo" id="d2010-el-salvador-t"><img class="bandera" src="img/banderas/el-salvador.svg" width="36" height="27" alt="" loading="lazy"> El Salvador <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="el-salvador-2019-asume-nayib-bukele">
+                  <p class="entrada-meta"><time datetime="2019-06-01">1 de junio de 2019</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Asume Nayib Bukele</h4>
+                  <p>Rompe el predominio de ARENA y el FMLN, que gobernaban desde el fin de la guerra.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="guatemala" aria-labelledby="d2010-guatemala-t">
+              <h3 class="grupo-titulo" id="d2010-guatemala-t"><img class="bandera" src="img/banderas/guatemala.svg" width="36" height="27" alt="" loading="lazy"> Guatemala <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="guatemala-2013-juicio-por-genocidio-a-rios-montt">
+                  <p class="entrada-meta"><time datetime="2013-05-10">10 de mayo de 2013</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Juicio por genocidio a Ríos Montt</h4>
+                  <p>Es condenado en mayo por genocidio y delitos de lesa humanidad; la Corte de Constitucionalidad anula la sentencia días después.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="haiti" aria-labelledby="d2010-haiti-t">
+              <h3 class="grupo-titulo" id="d2010-haiti-t"><img class="bandera" src="img/banderas/haiti.svg" width="36" height="27" alt="" loading="lazy"> Haití <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="haiti-2010-terremoto-del-12-de-enero">
+                  <p class="entrada-meta"><time datetime="2010-01-12">12 de enero de 2010</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Terremoto del 12 de enero</h4>
+                  <p>El sismo destruye gran parte de Puerto Príncipe y deja una de las mayores tragedias humanitarias de la región.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="honduras" aria-labelledby="d2010-honduras-t">
+              <h3 class="grupo-titulo" id="d2010-honduras-t"><img class="bandera" src="img/banderas/honduras.svg" width="36" height="27" alt="" loading="lazy"> Honduras <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="honduras-2017-elecciones-presidenciales-disputadas">
+                  <p class="entrada-meta"><time datetime="2017-11-26">26 de noviembre de 2017</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elecciones presidenciales disputadas</h4>
+                  <p>La reelección de Juan Orlando Hernández es cuestionada por la oposición y genera protestas.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="mexico" aria-labelledby="d2010-mexico-t">
+              <h3 class="grupo-titulo" id="d2010-mexico-t"><img class="bandera" src="img/banderas/mexico.svg" width="36" height="27" alt="" loading="lazy"> México <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="mexico-2013-reforma-energetica">
+                  <p class="entrada-meta"><time datetime="2013-12-20">20 de diciembre de 2013</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Reforma energética</h4>
+                  <p>Una reforma constitucional abre el petróleo y la electricidad a la inversión privada.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="nicaragua" aria-labelledby="d2010-nicaragua-t">
+              <h3 class="grupo-titulo" id="d2010-nicaragua-t"><img class="bandera" src="img/banderas/nicaragua.svg" width="36" height="27" alt="" loading="lazy"> Nicaragua <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="nicaragua-2018-protestas-y-crisis-sociopolitica">
+                  <p class="entrada-meta"><time datetime="2018-04-18">18 de abril de 2018</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Protestas y crisis sociopolítica</h4>
+                  <p>Las protestas iniciadas en abril por reformas a la seguridad social derivan en una represión con cientos de muertos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="panama" aria-labelledby="d2010-panama-t">
+              <h3 class="grupo-titulo" id="d2010-panama-t"><img class="bandera" src="img/banderas/panama.svg" width="36" height="27" alt="" loading="lazy"> Panamá <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="panama-2016-panama-papers">
+                  <p class="entrada-meta"><time datetime="2016-04-03">3 de abril de 2016</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Panama Papers</h4>
+                  <p>La filtración de documentos de un bufete panameño abre una crisis de reputación financiera.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="paraguay" aria-labelledby="d2010-paraguay-t">
+              <h3 class="grupo-titulo" id="d2010-paraguay-t"><img class="bandera" src="img/banderas/paraguay.svg" width="36" height="27" alt="" loading="lazy"> Paraguay <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="paraguay-2012-juicio-politico-a-fernando-lugo">
+                  <p class="entrada-meta"><time datetime="2012-06-22">22 de junio de 2012</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Juicio político a Fernando Lugo</h4>
+                  <p>El Congreso lo destituye en junio, tras los hechos de Curuguaty.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="peru" aria-labelledby="d2010-peru-t">
+              <h3 class="grupo-titulo" id="d2010-peru-t"><img class="bandera" src="img/banderas/peru.svg" width="36" height="27" alt="" loading="lazy"> Perú <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="peru-2011-ley-de-consulta-previa">
+                  <p class="entrada-meta"><time datetime="2011-09-06">6 de septiembre de 2011</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley de Consulta Previa</h4>
+                  <p>Se aprueba la ley que obliga a consultar a los pueblos indígenas antes de medidas que los afecten.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="republica-dominicana" aria-labelledby="d2010-republica-dominicana-t">
+              <h3 class="grupo-titulo" id="d2010-republica-dominicana-t"><img class="bandera" src="img/banderas/republica-dominicana.svg" width="36" height="27" alt="" loading="lazy"> República Dominicana <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="republica-dominicana-2010-nueva-constitucion">
+                  <p class="entrada-meta"><time datetime="2010-01-26">26 de enero de 2010</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Nueva Constitución</h4>
+                  <p>Se proclama en enero una nueva Constitución que reconoce nuevos derechos y reorganiza el Estado.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="uruguay" aria-labelledby="d2010-uruguay-t">
+              <h3 class="grupo-titulo" id="d2010-uruguay-t"><img class="bandera" src="img/banderas/uruguay.svg" width="36" height="27" alt="" loading="lazy"> Uruguay <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="uruguay-2013-regulacion-del-cannabis">
+                  <p class="entrada-meta"><time datetime="2013-12-10">10 de diciembre de 2013</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Regulación del cannabis</h4>
+                  <p>Uruguay es el primer país en regular de forma estatal la producción y venta de cannabis.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="venezuela" aria-labelledby="d2010-venezuela-t">
+              <h3 class="grupo-titulo" id="d2010-venezuela-t"><img class="bandera" src="img/banderas/venezuela.svg" width="36" height="27" alt="" loading="lazy"> Venezuela <span>2010</span></h3>
+              <label class="grupo-cerrar" for="d2010-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="venezuela-2013-muerte-de-hugo-chavez">
+                  <p class="entrada-meta"><time datetime="2013-03-05">5 de marzo de 2013</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Muerte de Hugo Chávez</h4>
+                  <p>Fallece el 5 de marzo y Nicolás Maduro gana las elecciones convocadas en abril.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </li>
+        <li class="decada" id="decada-2020">
+          <!-- Estado: un botón de opción por país. "ninguno" = nada elegido (entradas ocultas). -->
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-ninguno" value="" aria-label="Ocultar las entradas de 2020" checked>
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-argentina" value="argentina">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-bolivia" value="bolivia">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-brasil" value="brasil">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-chile" value="chile">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-colombia" value="colombia">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-costa-rica" value="costa-rica">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-cuba" value="cuba">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-ecuador" value="ecuador">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-el-salvador" value="el-salvador">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-guatemala" value="guatemala">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-haiti" value="haiti">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-honduras" value="honduras">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-mexico" value="mexico">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-nicaragua" value="nicaragua">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-panama" value="panama">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-paraguay" value="paraguay">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-peru" value="peru">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-republica-dominicana" value="republica-dominicana">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-uruguay" value="uruguay">
+          <input class="radio-oculto" type="radio" name="d2020" id="d2020-venezuela" value="venezuela">
+
+          <div class="decada-rueda">
+            <div class="decada-circulo">
+              <h2 class="decada-anio">2020</h2>
+            </div>
+            <label class="pais" for="d2020-argentina" data-p="argentina" style="--i:0">Argentina</label>
+            <label class="pais" for="d2020-bolivia" data-p="bolivia" style="--i:1">Bolivia</label>
+            <label class="pais" for="d2020-brasil" data-p="brasil" style="--i:2">Brasil</label>
+            <label class="pais" for="d2020-chile" data-p="chile" style="--i:3">Chile</label>
+            <label class="pais" for="d2020-colombia" data-p="colombia" style="--i:4">Colombia</label>
+            <label class="pais" for="d2020-costa-rica" data-p="costa-rica" style="--i:5">Costa Rica</label>
+            <label class="pais" for="d2020-cuba" data-p="cuba" style="--i:6">Cuba</label>
+            <label class="pais" for="d2020-ecuador" data-p="ecuador" style="--i:7">Ecuador</label>
+            <label class="pais" for="d2020-el-salvador" data-p="el-salvador" style="--i:8">El Salvador</label>
+            <label class="pais" for="d2020-guatemala" data-p="guatemala" style="--i:9">Guatemala</label>
+            <label class="pais" for="d2020-haiti" data-p="haiti" style="--i:10">Haití</label>
+            <label class="pais" for="d2020-honduras" data-p="honduras" style="--i:11">Honduras</label>
+            <label class="pais" for="d2020-mexico" data-p="mexico" style="--i:12">México</label>
+            <label class="pais" for="d2020-nicaragua" data-p="nicaragua" style="--i:13">Nicaragua</label>
+            <label class="pais" for="d2020-panama" data-p="panama" style="--i:14">Panamá</label>
+            <label class="pais" for="d2020-paraguay" data-p="paraguay" style="--i:15">Paraguay</label>
+            <label class="pais" for="d2020-peru" data-p="peru" style="--i:16">Perú</label>
+            <label class="pais" for="d2020-republica-dominicana" data-p="republica-dominicana" style="--i:17">República<br>Dominicana</label>
+            <label class="pais" for="d2020-uruguay" data-p="uruguay" style="--i:18">Uruguay</label>
+            <label class="pais" for="d2020-venezuela" data-p="venezuela" style="--i:19">Venezuela</label>
+          </div>
+
+          <div class="decada-panel">
+            <section class="grupo" data-p="argentina" aria-labelledby="d2020-argentina-t">
+              <h3 class="grupo-titulo" id="d2020-argentina-t"><img class="bandera" src="img/banderas/argentina.svg" width="36" height="27" alt="" loading="lazy"> Argentina <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="argentina-2020-ley-de-interrupcion-voluntaria-del-embarazo">
+                  <p class="entrada-meta"><time datetime="2020-12-30">30 de diciembre de 2020</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley de Interrupción Voluntaria del Embarazo</h4>
+                  <p>El Congreso sanciona en diciembre la ley que legaliza el aborto hasta la semana 14.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="bolivia" aria-labelledby="d2020-bolivia-t">
+              <h3 class="grupo-titulo" id="d2020-bolivia-t"><img class="bandera" src="img/banderas/bolivia.svg" width="36" height="27" alt="" loading="lazy"> Bolivia <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="bolivia-2020-eleccion-de-luis-arce">
+                  <p class="entrada-meta"><time datetime="2020-10-18">18 de octubre de 2020</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elección de Luis Arce</h4>
+                  <p>Gana en primera vuelta y devuelve al MAS al gobierno tras el período de transición.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="brasil" aria-labelledby="d2020-brasil-t">
+              <h3 class="grupo-titulo" id="d2020-brasil-t"><img class="bandera" src="img/banderas/brasil.svg" width="36" height="27" alt="" loading="lazy"> Brasil <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="brasil-2023-ataques-del-8-de-enero">
+                  <p class="entrada-meta"><time datetime="2023-01-08">8 de enero de 2023</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Ataques del 8 de enero</h4>
+                  <p>Manifestantes invaden las sedes de los tres poderes en Brasilia.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="chile" aria-labelledby="d2020-chile-t">
+              <h3 class="grupo-titulo" id="d2020-chile-t"><img class="bandera" src="img/banderas/chile.svg" width="36" height="27" alt="" loading="lazy"> Chile <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="chile-2022-plebiscito-constitucional">
+                  <p class="entrada-meta"><time datetime="2022-09-04">4 de septiembre de 2022</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Plebiscito constitucional</h4>
+                  <p>En septiembre, la opción Rechazo gana el plebiscito sobre el texto propuesto por la Convención.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="colombia" aria-labelledby="d2020-colombia-t">
+              <h3 class="grupo-titulo" id="d2020-colombia-t"><img class="bandera" src="img/banderas/colombia.svg" width="36" height="27" alt="" loading="lazy"> Colombia <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="colombia-2022-eleccion-de-gustavo-petro">
+                  <p class="entrada-meta"><time datetime="2022-06-19">19 de junio de 2022</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elección de Gustavo Petro</h4>
+                  <p>Es elegido en junio como el primer presidente de izquierda del país.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="costa-rica" aria-labelledby="d2020-costa-rica-t">
+              <h3 class="grupo-titulo" id="d2020-costa-rica-t"><img class="bandera" src="img/banderas/costa-rica.svg" width="36" height="27" alt="" loading="lazy"> Costa Rica <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="costa-rica-2021-ingreso-a-la-ocde">
+                  <p class="entrada-meta"><time datetime="2021-05-25">25 de mayo de 2021</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ingreso a la OCDE</h4>
+                  <p>Costa Rica se convierte en miembro de la Organización para la Cooperación y el Desarrollo Económicos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="cuba" aria-labelledby="d2020-cuba-t">
+              <h3 class="grupo-titulo" id="d2020-cuba-t"><img class="bandera" src="img/banderas/cuba.svg" width="36" height="27" alt="" loading="lazy"> Cuba <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="cuba-2021-tarea-ordenamiento">
+                  <p class="entrada-meta"><time datetime="2021-01-01">1 de enero de 2021</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Tarea Ordenamiento</h4>
+                  <p>Se unifica el sistema monetario y cambiario con la eliminación del peso convertible.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="ecuador" aria-labelledby="d2020-ecuador-t">
+              <h3 class="grupo-titulo" id="d2020-ecuador-t"><img class="bandera" src="img/banderas/ecuador.svg" width="36" height="27" alt="" loading="lazy"> Ecuador <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="ecuador-2022-paro-nacional-indigena">
+                  <p class="entrada-meta"><time datetime="2022-06-13">13 de junio de 2022</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Paro nacional indígena</h4>
+                  <p>En junio, una movilización encabezada por la CONAIE exige bajar el precio de los combustibles.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="el-salvador" aria-labelledby="d2020-el-salvador-t">
+              <h3 class="grupo-titulo" id="d2020-el-salvador-t"><img class="bandera" src="img/banderas/el-salvador.svg" width="36" height="27" alt="" loading="lazy"> El Salvador <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="el-salvador-2021-ley-bitcoin">
+                  <p class="entrada-meta"><time datetime="2021-06-09">9 de junio de 2021</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Ley Bitcoin</h4>
+                  <p>El Salvador adopta el bitcoin como moneda de curso legal junto al dólar.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="guatemala" aria-labelledby="d2020-guatemala-t">
+              <h3 class="grupo-titulo" id="d2020-guatemala-t"><img class="bandera" src="img/banderas/guatemala.svg" width="36" height="27" alt="" loading="lazy"> Guatemala <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="guatemala-2023-elecciones-presidenciales">
+                  <p class="entrada-meta"><time datetime="2023-08-20">20 de agosto de 2023</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elecciones presidenciales</h4>
+                  <p>Bernardo Arévalo gana la segunda vuelta de agosto y asume en enero de 2024 tras un proceso electoral disputado.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="haiti" aria-labelledby="d2020-haiti-t">
+              <h3 class="grupo-titulo" id="d2020-haiti-t"><img class="bandera" src="img/banderas/haiti.svg" width="36" height="27" alt="" loading="lazy"> Haití <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="haiti-2021-asesinato-de-jovenel-moise">
+                  <p class="entrada-meta"><time datetime="2021-07-07">7 de julio de 2021</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Asesinato de Jovenel Moïse</h4>
+                  <p>El presidente es asesinado en julio en su residencia, lo que profundiza la crisis política e institucional.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="honduras" aria-labelledby="d2020-honduras-t">
+              <h3 class="grupo-titulo" id="d2020-honduras-t"><img class="bandera" src="img/banderas/honduras.svg" width="36" height="27" alt="" loading="lazy"> Honduras <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="honduras-2021-eleccion-de-xiomara-castro">
+                  <p class="entrada-meta"><time datetime="2021-11-28">28 de noviembre de 2021</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elección de Xiomara Castro</h4>
+                  <p>Gana la presidencia y se convierte en la primera mujer en ocupar el cargo en Honduras.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="mexico" aria-labelledby="d2020-mexico-t">
+              <h3 class="grupo-titulo" id="d2020-mexico-t"><img class="bandera" src="img/banderas/mexico.svg" width="36" height="27" alt="" loading="lazy"> México <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="mexico-2020-entrada-en-vigor-del-t-mec">
+                  <p class="entrada-meta"><time datetime="2020-07-01">1 de julio de 2020</time> · Política pública</p>
+                  <h4 class="entrada-titulo">Entrada en vigor del T-MEC</h4>
+                  <p>El tratado con Estados Unidos y Canadá reemplaza al TLCAN el 1 de julio.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="nicaragua" aria-labelledby="d2020-nicaragua-t">
+              <h3 class="grupo-titulo" id="d2020-nicaragua-t"><img class="bandera" src="img/banderas/nicaragua.svg" width="36" height="27" alt="" loading="lazy"> Nicaragua <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="nicaragua-2021-elecciones-generales">
+                  <p class="entrada-meta"><time datetime="2021-11-07">7 de noviembre de 2021</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elecciones generales</h4>
+                  <p>Ortega es reelecto mientras varios candidatos opositores permanecen detenidos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="panama" aria-labelledby="d2020-panama-t">
+              <h3 class="grupo-titulo" id="d2020-panama-t"><img class="bandera" src="img/banderas/panama.svg" width="36" height="27" alt="" loading="lazy"> Panamá <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="panama-2023-protestas-contra-la-mineria">
+                  <p class="entrada-meta"><time datetime="2023-10">octubre de 2023</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Protestas contra la minería</h4>
+                  <p>Las protestas contra el contrato de Cobre Panamá terminan con un fallo de inconstitucionalidad en noviembre.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="paraguay" aria-labelledby="d2020-paraguay-t">
+              <h3 class="grupo-titulo" id="d2020-paraguay-t"><img class="bandera" src="img/banderas/paraguay.svg" width="36" height="27" alt="" loading="lazy"> Paraguay <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="paraguay-2023-eleccion-de-santiago-pena">
+                  <p class="entrada-meta"><time datetime="2023-04-30">30 de abril de 2023</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elección de Santiago Peña</h4>
+                  <p>Gana en abril y devuelve la presidencia al Partido Colorado.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="peru" aria-labelledby="d2020-peru-t">
+              <h3 class="grupo-titulo" id="d2020-peru-t"><img class="bandera" src="img/banderas/peru.svg" width="36" height="27" alt="" loading="lazy"> Perú <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="peru-2020-crisis-politica-de-noviembre">
+                  <p class="entrada-meta"><time datetime="2020-11-09">9 de noviembre de 2020</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Crisis política de noviembre</h4>
+                  <p>Una sucesión de tres presidentes en pocos días sacude al país tras la destitución de Martín Vizcarra.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="republica-dominicana" aria-labelledby="d2020-republica-dominicana-t">
+              <h3 class="grupo-titulo" id="d2020-republica-dominicana-t"><img class="bandera" src="img/banderas/republica-dominicana.svg" width="36" height="27" alt="" loading="lazy"> República Dominicana <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="republica-dominicana-2020-alternancia-en-las-elecciones">
+                  <p class="entrada-meta"><time datetime="2020-07-05">5 de julio de 2020</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Alternancia en las elecciones</h4>
+                  <p>Luis Abinader gana la presidencia y termina con 16 años de gobiernos del PLD.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="uruguay" aria-labelledby="d2020-uruguay-t">
+              <h3 class="grupo-titulo" id="d2020-uruguay-t"><img class="bandera" src="img/banderas/uruguay.svg" width="36" height="27" alt="" loading="lazy"> Uruguay <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="uruguay-2020-asume-luis-lacalle-pou">
+                  <p class="entrada-meta"><time datetime="2020-03-01">1 de marzo de 2020</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Asume Luis Lacalle Pou</h4>
+                  <p>Gobierna una coalición multicolor y, en marzo, declara la emergencia sanitaria por el COVID-19.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="grupo" data-p="venezuela" aria-labelledby="d2020-venezuela-t">
+              <h3 class="grupo-titulo" id="d2020-venezuela-t"><img class="bandera" src="img/banderas/venezuela.svg" width="36" height="27" alt="" loading="lazy"> Venezuela <span>2020</span></h3>
+              <label class="grupo-cerrar" for="d2020-ninguno">Ocultar</label>
+              <ul class="entradas">
+                <li class="entrada" data-slug="venezuela-2024-elecciones-presidenciales">
+                  <p class="entrada-meta"><time datetime="2024-07-28">28 de julio de 2024</time> · Evento histórico</p>
+                  <h4 class="entrada-titulo">Elecciones presidenciales</h4>
+                  <p>El Consejo Nacional Electoral proclama ganador a Maduro, resultado que la oposición y varios gobiernos cuestionan.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </li>
+    </ol>
+  </main>
+
+  <footer class="ms-pie">
+    <div class="ms-pie-inner">
+      <div>
+        <h2 class="ms-pie-titulo">Contacto</h2>
+        <p class="ms-pie-texto"><a href="mailto:soporte.materiasur@gmail.com">soporte.materiasur@gmail.com</a></p>
+      </div>
+      <div>
+        <h2 class="ms-pie-titulo">Legales</h2>
+        <p class="ms-pie-texto">Información legal</p>
+      </div>
+    </div>
+    <p class="ms-pie-copy">© 2026 Materia Sur.</p>
+  </footer>
+</div>
+</body>
+</html>
