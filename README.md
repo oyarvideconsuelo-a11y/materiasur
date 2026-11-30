@@ -52,28 +52,3 @@ Hay una sola hoja para todo el sitio: `stylesheet.css`. No se cargan otras.
 | 40 | Mapa interactivo |
 
 Color `#E40060`, fondo blanco, tipografía Archivo (Montserrat solo en la línea "fecha · tipo" de la línea de tiempo). Las fuentes se cargan desde Google Fonts.
-
-## Cómo agregar un producto
-
-1. Subir la foto a `img/galeria/` (por ejemplo `nombre-del-producto.jpg`).
-2. Copiar una `ficha-*.html` existente como `ficha-nombre-del-producto.html` y completar los datos que se conocen. Los datos que no se tienen no se muestran.
-3. Agregar un `<li class="galeria-item">` en `galeria.html` con el enlace a la ficha y la imagen (con `alt`, `width` y `height`).
-
-## Cambiar el mapa
-
-En `mapainteractivo.html`, cambiar el valor de `mid=` en el `src` del iframe por el del nuevo My Maps. El mapa tiene que estar compartido como "cualquier persona con el enlace puede ver".
-
-## Ver el sitio en tu computadora
-
-Abrir `index.html` en el navegador. No hace falta instalar nada.
-
-## Publicación
-
-Cada vez que se sube un cambio a la rama `main`, GitHub Actions publica el repositorio completo en GitHub Pages (`.github/workflows/static.yml`).
-
-## Pendientes
-
-- Crear la página de información legal (hoy el pie muestra "Información legal" como texto, sin enlace).
-- Validar con la cátedra las entradas y fechas de la línea de tiempo y las identificaciones de algunos productos.
-- Fuente y derechos de imagen de las fotos de la galería y de la portada.
-- Reemplazar el borrador del manifiesto por el texto de la cátedra.
